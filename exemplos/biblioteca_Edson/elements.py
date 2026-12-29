@@ -140,13 +140,13 @@ class LinearTriangleEdson(MyElement):
     #def CalcKgeo(self, elem):
     
     def CalcKgeo(self):
-        noh1 = int(self.Topology[0])
-        noh2 = int(self.Topology[1])
-        noh3 = int(self.Topology[2])
-        #print(noh1, noh2, noh3)
+        noh_l = int(self.Topology[0])
+        noh_m = int(self.Topology[1])
+        noh_n = int(self.Topology[2])
+        #print(nohnoh_l1, noh_m, noh_n)
         
-        x = [self.Coordinates[noh1][0], self.Coordinates[noh2][0], self.Coordinates[noh3][0]]
-        y = [self.Coordinates[noh1][1], self.Coordinates[noh2][1], self.Coordinates[noh3][1]]
+        x = [self.Coordinates[noh_l][0], self.Coordinates[noh_m][0], self.Coordinates[noh_n][0]]
+        y = [self.Coordinates[noh_l][1], self.Coordinates[noh_m][1], self.Coordinates[noh_n][1]]
 
         triangulo = np.array([ [1, x[0],  y[0]], [1, x[1],  y[1]], [1, x[2],  y[2]]], dtype=np.float64)
         area_triangulo = abs((np.linalg.det(triangulo))/2)
@@ -165,13 +165,8 @@ class LinearTriangleEdson(MyElement):
                                         [Y_12, Y_22, Y_23],      
                                         [Y_13, Y_23, Y_33]       
                                         ])
-        '''
-        self.KGeo = (1 /(4.0*area_triangulo*self.Altura2D))*np.array([[Y_11, Y_12, Y_13], 
-                                        [Y_12, Y_22, Y_23],      
-                                        [Y_13, Y_23, Y_33]       
-                                        ])
-        '''
-        #print(noh1,noh2,noh3)
+
+
         #print('x',x)
         #print('y',y)
         #print('KGeo1 zz \n', self.KGeo)
@@ -228,20 +223,15 @@ class LinearLineHua(MyElement):
         #print('KGeo_Hua', self.KGeo)
         self.KGeo = ((self.Altura2D * lenth_a) / (6.0 * zc)) * mHua
         #print('KGeo_Hua', self.KGeo)
+        
     def CalcCentroid(self):
         if self.Topology is None:
-            raise Exception("MyElement(): CalcCentroid(): Topology not defined.")
-        
-        self.Centroid = np.zeros(3, dtype=float)
-
-        for i in range(self.Topology.size - 1): # o último nó é o nó virtual, não tem coordenada
-            self.Centroid[0] += self.Coordinates[int(self.Topology[i])][0]
-            self.Centroid[1] += self.Coordinates[int(self.Topology[i])][1]
-            self.Centroid[2] += self.Coordinates[int(self.Topology[i])][2]
-        
-        self.Centroid[0] /= self.Topology.size
-        self.Centroid[1] /= self.Topology.size
-        self.Centroid[2] /= self.Topology.size
+            raise ValueError("Topology not defined.")
+        physical_nodes = self.Topology[:-1]
+        self.Centroid = np.mean(
+            self.Coordinates[physical_nodes],
+            axis=0
+        )
 
 # Elemento linear unidimensional
 # Equacionamento deduzido em ..
@@ -319,12 +309,12 @@ class LinearTriangleAnisotropic(MyElement):
     #def CalcKgeo(self, elem):
 
     def CalcKgeo(self):
-        noh1 = int(self.Topology[0])
-        noh2 = int(self.Topology[1])
-        noh3 = int(self.Topology[2])
+        noh_l = int(self.Topology[0])
+        noh_m = int(self.Topology[1])
+        noh_n = int(self.Topology[2])
     
-        x = [self.Coordinates[noh1][0], self.Coordinates[noh2][0], self.Coordinates[noh3][0]]
-        y = [self.Coordinates[noh1][1], self.Coordinates[noh2][1], self.Coordinates[noh3][1]]
+        x = [self.Coordinates[noh_l][0], self.Coordinates[noh_m][0], self.Coordinates[noh_n][0]]
+        y = [self.Coordinates[noh_l][1], self.Coordinates[noh_m][1], self.Coordinates[noh_n][1]]
     
         triangulo = np.array([
             [1, x[0], y[0]],
@@ -343,24 +333,12 @@ class LinearTriangleAnisotropic(MyElement):
         G_n = x[1] - x[0]
     
         fator = self.Altura2D / (4.0 * area_triangulo)
-    
-        self.Kxx = fator * np.array([
-            [B_l*B_l, B_l*B_m, B_l*B_n],
-            [B_m*B_l, B_m*B_m, B_m*B_n],
-            [B_n*B_l, B_n*B_m, B_n*B_n]
-        ], dtype=np.float64)
-    
-        self.Kxy = fator * np.array([
-            [2.0*B_l*G_l, B_l*G_m + G_l*B_m, B_l*G_n + G_l*B_n],
-            [B_m*G_l + G_m*B_l, 2.0*B_m*G_m, B_m*G_n + G_m*B_n],
-            [B_n*G_l + G_n*B_l, B_n*G_m + G_n*B_m, 2.0*B_n*G_n]
-        ], dtype=np.float64)
-    
-        self.Kyy = fator * np.array([
-            [G_l*G_l, G_l*G_m, G_l*G_n],
-            [G_m*G_l, G_m*G_m, G_m*G_n],
-            [G_n*G_l, G_n*G_m, G_n*G_n]
-        ], dtype=np.float64)
+ 
+        b = np.array([B_l, B_m, B_n], dtype=float)
+        g = np.array([G_l, G_m, G_n], dtype=float)        
+        self.Kxx = fator * np.outer(b, b)        
+        self.Kxy = fator * (np.outer(b, g) + np.outer(g, b))     
+        self.Kyy = fator * np.outer(g, g)
         
         # Se houver sigma definido, monta também a matriz local completa
         if self.PhysicalEntity >= 1000 and self.mymesh.sigma_vec is not None:
@@ -378,34 +356,297 @@ class LinearTriangleAnisotropic(MyElement):
                 sigma_xx * self.Kxx
                 + sigma_xy * self.Kxy
                 + sigma_yy * self.Kyy )
-            ''' 
-            Sx = sigma[0]
-            Sxy_original = sigma[1]
-            Sy = sigma[2]
             
-            
-            # Ângulo de rotação em graus
-            atheta_deg = self.mymesh.thetaAngle  # ou self.thetaAngle, se estiver no elemento
-            #atheta_deg = 0.0  # ou self.thetaAngle, se estiver no elemento
-            atheta = np.deg2rad(atheta_deg)
-    
-            c = np.cos(atheta)
-            s = np.sin(atheta)
-    
-            # Caso principal: tensor diagonal [Sx, Sy] rotacionado
-            sigma_xx = Sx*c**2 + Sy*s**2
-            sigma_xy = (Sx - Sy)*s*c
-            sigma_yy = Sx*s**2 + Sy*c**2
-            
-            self.KGeo = (
-                sigma_xx * self.Kxx
-                + sigma_xy * self.Kxy
-                + sigma_yy * self.Kyy )
-            '''
-
-
-
 
 
         #print('KGeo1', self.KGeo)
-    
+        
+class LinearTetrahedron(MyElement):
+
+    def __init__(self, mymesh=None):
+        super().__init__(mymesh)
+
+        self.Volume = None
+        self.B = None
+
+    def CalcGeometry(self):
+
+        if self.Topology is None:
+            raise ValueError("Topology not defined.")
+
+        if len(self.Topology) != 4:
+            raise ValueError(
+                "O tetraedro deve possuir quatro nós."
+            )
+
+        coordinates = np.asarray(
+            self.Coordinates[self.Topology, :3],
+            dtype=float
+        )
+
+        if not np.all(np.isfinite(coordinates)):
+            raise ValueError("Coordenadas inválidas.")
+
+        # Coordenadas relativas ao primeiro nó
+        relative_coordinates = coordinates - coordinates[0]
+
+        M = np.column_stack((
+            np.ones(4),
+            relative_coordinates
+        ))
+
+        det_M = np.linalg.det(M)
+
+        self.Volume = abs(det_M) / 6.0
+
+        if self.Volume <= 0 or not np.isfinite(self.Volume):
+            raise ValueError("Tetraedro degenerado.")
+
+        # Coeficientes das funções de forma
+        coefficients = np.linalg.solve(M, np.eye(4))
+
+        # Gradientes das funções de forma
+        self.B = coefficients[1:, :]
+
+    def CalcKgeo(self):
+
+        self.CalcGeometry()
+
+        self.KGeo = (
+            self.Volume * (self.B.T @ self.B)
+        )
+       
+class LinearTetrahedronAnisotropic(LinearTetrahedron):
+
+    def __init__(self, mymesh=None):
+        super().__init__(mymesh)
+
+        self.Kxx = None
+        self.Kxy = None
+        self.Kxz = None
+        self.Kyy = None
+        self.Kyz = None
+        self.Kzz = None
+
+        self.SigmaTensor = None
+
+    def CalcKgeo(self):
+
+        self.CalcGeometry()
+
+        bx = self.B[0, :]
+        by = self.B[1, :]
+        bz = self.B[2, :]
+
+        V = self.Volume
+
+        # Componentes diagonais
+
+        self.Kxx = V * np.outer(bx, bx)
+
+        self.Kyy = V * np.outer(by, by)
+
+        self.Kzz = V * np.outer(bz, bz)
+
+        # Componentes fora da diagonal
+
+        self.Kxy = V * (
+            np.outer(bx, by) +
+            np.outer(by, bx)
+        )
+
+        self.Kxz = V * (
+            np.outer(bx, bz) +
+            np.outer(bz, bx)
+        )
+
+        self.Kyz = V * (
+            np.outer(by, bz) +
+            np.outer(bz, by)
+        )
+
+        # Atualiza a matriz completa, caso sigma já exista
+        if self.SigmaTensor is not None:
+
+            self.UpdateKgeo()
+
+    def SetSigmaTensor(self, sigma):
+
+        sigma = np.asarray(sigma, dtype=float)
+
+        if sigma.shape != (6,):
+            raise ValueError(
+                "Esperado [Sxx, Sxy, Sxz, Syy, Syz, Szz]."
+            )
+
+        if not np.all(np.isfinite(sigma)):
+            raise ValueError("Tensor inválido.")
+
+        Sxx, Sxy, Sxz, Syy, Syz, Szz = sigma
+
+        tensor = np.array([
+            [Sxx, Sxy, Sxz],
+            [Sxy, Syy, Syz],
+            [Sxz, Syz, Szz]
+        ], dtype=float)
+
+        # Verificação da definição positiva
+        try:
+            np.linalg.cholesky(tensor)
+
+        except np.linalg.LinAlgError:
+            raise ValueError(
+                "Tensor de condutividade não positivo definido."
+            )
+
+        self.SigmaTensor = tensor
+
+        self.Sigma = 1.0
+        self.Rho = 1.0
+
+        if self.Kxx is not None:
+
+            self.UpdateKgeo()
+
+    def UpdateKgeo(self):
+
+        if self.SigmaTensor is None:
+            raise ValueError("Tensor não definido.")
+
+        if self.Kxx is None:
+            raise ValueError("Geometria não calculada.")
+
+        Sxx = self.SigmaTensor[0, 0]
+        Sxy = self.SigmaTensor[0, 1]
+        Sxz = self.SigmaTensor[0, 2]
+
+        Syy = self.SigmaTensor[1, 1]
+        Syz = self.SigmaTensor[1, 2]
+
+        Szz = self.SigmaTensor[2, 2]
+
+        self.KGeo = (
+            Sxx * self.Kxx +
+            Sxy * self.Kxy +
+            Sxz * self.Kxz +
+            Syy * self.Kyy +
+            Syz * self.Kyz +
+            Szz * self.Kzz
+        )
+
+
+class LinearSurfaceHua(MyElement):
+
+    def __init__(self, mymesh=None):
+        super().__init__(mymesh)
+        self.FlagIsElectrode = True
+        self.Area = None
+        self.ZContact = 1.0
+        self.Sigma = 1.0
+        self.Rho = 1.0
+
+    # ========================================================
+    # 1. Coordenadas dos nos fisicos
+    # ========================================================
+    def GetPhysicalCoordinates(self):
+        if self.Topology is None:
+            raise ValueError("LinearSurfaceHua: Topology not defined.")
+        if len(self.Topology) != 4:
+            raise ValueError("LinearSurfaceHua: esperado 3 nos fisicos " "e 1 no virtual.")
+        if self.Coordinates is None:
+            raise ValueError("LinearSurfaceHua: Coordinates not defined.")
+        physical_nodes = np.asarray(self.Topology[:-1])
+        if not np.issubdtype(physical_nodes.dtype, np.integer):
+            raise ValueError("LinearSurfaceHua: indices devem ser inteiros.")
+        if len(np.unique(physical_nodes)) != 3:
+            raise ValueError("LinearSurfaceHua: nos fisicos repetidos.")
+        if np.any(physical_nodes < 0) or np.any(physical_nodes >= len(self.Coordinates)):
+            raise ValueError("LinearSurfaceHua: indice de no invalido.")
+        coordinates = np.asarray(self.Coordinates[physical_nodes, :3], dtype=float)
+        if coordinates.shape != (3, 3):
+            raise ValueError("LinearSurfaceHua: coordenadas invalidas.")
+        if not np.all(np.isfinite(coordinates)):
+            raise ValueError("LinearSurfaceHua: coordenadas nao finitas.")
+        return coordinates
+
+    # ========================================================
+    # 2. Calculo da geometria
+    # ========================================================
+
+    def CalcGeometry(self):
+        coordinates = self.GetPhysicalCoordinates()
+        r_l = coordinates[0]
+        r_m = coordinates[1]
+        r_n = coordinates[2]
+        a = r_m - r_l
+        b = r_n - r_l
+        self.Area = 0.5 * np.linalg.norm(np.cross(a, b))
+        if not np.isfinite(self.Area) or self.Area <= 0:
+            raise ValueError("LinearSurfaceHua: area invalida.")
+
+    # ========================================================
+    # 3. Calculo do centroide
+    # ========================================================
+
+    def CalcCentroid(self):
+        coordinates = self.GetPhysicalCoordinates()
+        self.Centroid = np.mean(coordinates, axis=0)
+
+    # ========================================================
+    # 4. Matriz de rigidez geometrica
+    # ========================================================
+
+    def CalcKgeo(self):
+        self.CalcGeometry()
+        mHua = np.array([
+            [ 2.0,  1.0,  1.0, -4.0],
+            [ 1.0,  2.0,  1.0, -4.0],
+            [ 1.0,  1.0,  2.0, -4.0],
+            [-4.0, -4.0, -4.0, 12.0]], dtype=float)
+        self.KGeo = (self.Area / 12.0) * mHua
+        self.CalcKHua()
+
+    # ========================================================
+    # 5. Definicao da impedancia de contato
+    # ========================================================
+
+    def SetZContact(self, zc):
+        zc = float(zc)
+        if not np.isfinite(zc) or zc <= 0:
+            raise ValueError("LinearSurfaceHua: impedancia de ""contato deve ser positiva e finita.")
+        self.ZContact = zc
+        self.Rho = zc
+        self.Sigma = 1.0 / zc
+        if self.KGeo is not None:
+            self.CalcKHua()
+
+    # ========================================================
+    # 6. Matriz de rigidez incluindo a impedancia
+    # ========================================================
+
+    def CalcKHua(self):
+        if self.KGeo is None:
+            raise ValueError("LinearSurfaceHua: KGeo not calculated.")
+        self.KHua = self.KGeo / self.ZContact
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
