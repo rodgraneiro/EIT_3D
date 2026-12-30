@@ -32,25 +32,18 @@ class forward_problem_3D:
         # =====================================================
         # 1. Validacao da malha
         # =====================================================
-
         if not hasattr(mymesh, "KGlobal"):
             raise TypeError("Parametro incorreto: mymesh.")
-
         if mymesh.dim != 3:
             raise ValueError("A malha deve ser tridimensional.")
-
         self.mymesh = mymesh
-
         self.NumberOfNodes = mymesh.NumberOfNodes
         self.NumberOfElectrodes = mymesh.NumberOfElectrodes
-
         # =====================================================
         # 2. Parametros do problema direto
         # =====================================================
-
         self.name = name
         self.imageSave = imageSave
-
         self.SkipPattern = SkipPattern
         self.VirtualNode = VirtualNode
         self.I = I
@@ -58,31 +51,31 @@ class forward_problem_3D:
         # =====================================================
         # 3. Variaveis do problema direto
         # =====================================================
-
         self.KGlobal = None
-
         self.corrente = None
         self.vetor_corrente_cond_contorno = None
-
         self.Vmedido = None
         self.Vmedido_eletrodos = None
-
-        self.Solver = None
-        
+        self.Solver = None    
         self.FactorizationTime = None
         self.FactorizedMatrix = None       
         self.NumberOfFactorizations = 0
-
+        
+        # Resultados do problema direto
+        self.V = None
+        self.ResidualMatrix = None
+        self.RelativeResidual = None
+        self.IndividualResiduals = None
+        self.SolutionTime = None
+        # Potenciais eletricos
+        self.V_nos = None
+        self.V_FEM = None
         # =====================================================
         # 4. Potencial eletrico de referencia
         # =====================================================
 
         if V_imposto is None:
-
-            V_imposto = [
-                [self.mymesh.GndNode, 0.0]
-            ]
-
+            V_imposto = [[self.mymesh.GndNode, 0.0]]
         self.V_imposto = V_imposto
 
         # =====================================================
@@ -734,8 +727,417 @@ class forward_problem_3D:
         print("=" * 65)
         return self.Solver
 
+    def Solve(self):
+
+        """
+        Resolve o problema direto anisotropico 3D
+        para todos os padroes de injecao.
+
+        A fatoracao esparsa da matriz de rigidez
+        global condicionada e reutilizada para
+        todos os vetores de corrente.
+
+        Returns
+        -------
+        V : numpy.ndarray
+            Matriz de potenciais eletricos.
+        """
+
+        from time import perf_counter
+
+        # =====================================================
+        # 1. Validacao da matriz global
+        # =====================================================
+
+        if self.KGlobal is None:
+
+            raise ValueError(
+                "A matriz global condicionada "
+                "ainda nao foi construida."
+            )
+
+        # =====================================================
+        # 2. Validacao da matriz de correntes
+        # =====================================================
+
+        if self.vetor_corrente_cond_contorno is None:
+
+            raise ValueError(
+                "A matriz de correntes condicionada "
+                "ainda nao foi construida."
+            )
+
+        B = np.asarray(
+            self.vetor_corrente_cond_contorno,
+            dtype=float
+        )
+
+        expected_shape = (
+            self.NumberOfNodes,
+            self.NumberOfPatterns
+        )
+
+        if B.shape != expected_shape:
+
+            raise ValueError(
+                f"Dimensao incorreta da matriz de correntes. "
+                f"Esperado: {expected_shape}. "
+                f"Recebido: {B.shape}."
+            )
+
+        if not np.all(np.isfinite(B)):
+
+            raise ValueError(
+                "A matriz de correntes possui "
+                "NaN ou infinito."
+            )
+
+        # =====================================================
+        # 3. Fatoracao da matriz global
+        # =====================================================
+
+        self.FactorizeKGlobal()
+
+        if self.Solver is None:
+
+            raise RuntimeError(
+                "O Solver nao foi inicializado."
+            )
+
+        # =====================================================
+        # 4. Inicializacao da matriz de potenciais
+        # =====================================================
+
+        V = np.zeros(
+            expected_shape,
+            dtype=float
+        )
+
+        # =====================================================
+        # 5. Inicializacao do contador de tempo
+        # =====================================================
+
+        t_inicio = perf_counter()
+
+        # =====================================================
+        # 6. Solucao dos padroes de injecao
+        # =====================================================
+
+        for p in range(self.NumberOfPatterns):
+
+            V[:, p] = self.Solver(
+                B[:, p]
+            )
+
+        tempo_solucao = (
+            perf_counter() - t_inicio
+        )
+
+        # =====================================================
+        # 7. Validacao dos potenciais calculados
+        # =====================================================
+
+        if not np.all(np.isfinite(V)):
+
+            raise RuntimeError(
+                "A solucao possui NaN ou infinito."
+            )
+
+        # =====================================================
+        # 8. Calculo da matriz de residuos
+        # =====================================================
+
+        R = self.KGlobal @ V - B
+
+        norma_B = np.linalg.norm(
+            B,
+            ord="fro"
+        )
+
+        norma_R = np.linalg.norm(
+            R,
+            ord="fro"
+        )
+
+        if norma_B > 0.0:
+
+            residuo_relativo = (
+                norma_R / norma_B
+            )
+
+        else:
+
+            residuo_relativo = norma_R
+
+        # =====================================================
+        # 9. Residuos individuais
+        # =====================================================
+
+        normas_B = np.linalg.norm(
+            B,
+            axis=0
+        )
+
+        normas_R = np.linalg.norm(
+            R,
+            axis=0
+        )
+
+        residuos_individuais = np.divide(
+            normas_R,
+            normas_B,
+            out=normas_R.copy(),
+            where=normas_B > 0.0
+        )
+
+        # =====================================================
+        # 10. Armazenamento dos resultados
+        # =====================================================
+
+        self.V = V
+
+        self.ResidualMatrix = R
+
+        self.RelativeResidual = residuo_relativo
+
+        self.IndividualResiduals = (
+            residuos_individuais
+        )
+
+        self.SolutionTime = tempo_solucao
+
+        # =====================================================
+        # 11. Apresentacao dos resultados
+        # =====================================================
+
+        print("=" * 65)
+
+        print("SOLUCAO DO PROBLEMA DIRETO 3D")
+
+        print(
+            "Numero de nos:",
+            self.NumberOfNodes
+        )
+
+        print(
+            "Numero de padroes:",
+            self.NumberOfPatterns
+        )
+
+        print(
+            "Dimensao dos potenciais:",
+            self.V.shape
+        )
+
+        print(
+            "Numero de potenciais:",
+            self.V.size
+        )
+
+        print(
+            "Numero de fatoracoes:",
+            self.NumberOfFactorizations
+        )
+
+        print(
+            "Tempo de fatoracao (s):",
+            self.FactorizationTime
+        )
+
+        print(
+            "Tempo de solucao (s):",
+            self.SolutionTime
+        )
+
+        print(
+            "Tempo medio por padrao (s):",
+            self.SolutionTime /
+            self.NumberOfPatterns
+        )
+
+        print(
+            "Potencial minimo (V):",
+            np.min(self.V)
+        )
+
+        print(
+            "Potencial maximo (V):",
+            np.max(self.V)
+        )
+
+        print(
+            "Residuo relativo global:",
+            self.RelativeResidual
+        )
+
+        print(
+            "Maior residuo individual:",
+            np.max(self.IndividualResiduals)
+        )
+
+        print("=" * 65)
+
+        return self.V
 
 
+    def ExtractPotentials(self):
+
+        """
+        Extrai os potenciais eletricos dos nos fisicos
+        e dos nos virtuais associados aos eletrodos.
+
+        Returns
+        -------
+        V_nos : ndarray
+            Potenciais eletricos dos nos fisicos.
+
+        V_FEM : ndarray
+            Potenciais eletricos dos eletrodos.
+        """
+
+        # =====================================================
+        # 1. Verificacao da solucao
+        # =====================================================
+
+        if self.V is None:
+
+            raise ValueError(
+                "O problema direto ainda nao foi resolvido."
+            )
+
+        V = np.asarray(self.V, dtype=float)
+
+        # =====================================================
+        # 2. Informacoes da malha
+        # =====================================================
+
+        Nn = self.mymesh.NumberOfPhysicalNodes
+        Nel = self.mymesh.NumberOfElectrodes
+        Ntotal = self.mymesh.NumberOfNodes
+
+        electrode_nodes = np.asarray(
+            self.mymesh.ElectrodeNodes
+        )
+
+        # =====================================================
+        # 3. Validacao das dimensoes
+        # =====================================================
+
+        if V.ndim != 2:
+
+            raise ValueError(
+                "A matriz de potenciais deve ser bidimensional."
+            )
+
+        if V.shape[0] != Ntotal:
+
+            raise ValueError(
+                "Numero incorreto de potenciais eletricos."
+            )
+
+        if V.shape[1] == 0:
+
+            raise ValueError(
+                "Nenhum padrao de injecao encontrado."
+            )
+
+        if not np.all(np.isfinite(V)):
+
+            raise ValueError(
+                "A matriz de potenciais possui NaN ou infinito."
+            )
+
+        if Ntotal != Nn + Nel:
+
+            raise ValueError(
+                "Numero total de nos inconsistente."
+            )
+
+        # =====================================================
+        # 4. Validacao dos nos virtuais
+        # =====================================================
+
+        if electrode_nodes.shape != (Nel,):
+
+            raise ValueError(
+                "Dimensao incorreta dos nos virtuais."
+            )
+
+        if not np.issubdtype(
+            electrode_nodes.dtype, np.integer
+        ):
+
+            raise ValueError(
+                "Os indices dos nos virtuais devem ser inteiros."
+            )
+
+        expected_nodes = np.arange(Nn, Ntotal)
+
+        if not np.array_equal(
+            electrode_nodes, expected_nodes
+        ):
+
+            raise ValueError(
+                "Numeracao incorreta dos nos virtuais."
+            )
+
+        # =====================================================
+        # 5. Extracao dos potenciais fisicos
+        # =====================================================
+
+        self.V_nos = V[:Nn, :].copy()
+
+        # =====================================================
+        # 6. Extracao dos potenciais dos eletrodos
+        # =====================================================
+
+        self.V_FEM = V[electrode_nodes, :].copy()
+
+        # =====================================================
+        # 7. Apresentacao dos resultados
+        # =====================================================
+
+        print("=" * 65)
+        print("EXTRACAO DOS POTENCIAIS ELETRICOS 3D")
+        print("=" * 65)
+
+        print("Dimensao de V:", V.shape)
+
+        print(
+            "Dimensao de V_nos:",
+            self.V_nos.shape
+        )
+
+        print(
+            "Dimensao de V_FEM:",
+            self.V_FEM.shape
+        )
+
+        print(
+            "Potencial fisico minimo (V):",
+            np.min(self.V_nos)
+        )
+
+        print(
+            "Potencial fisico maximo (V):",
+            np.max(self.V_nos)
+        )
+
+        print(
+            "Potencial dos eletrodos minimo (V):",
+            np.min(self.V_FEM)
+        )
+
+        print(
+            "Potencial dos eletrodos maximo (V):",
+            np.max(self.V_FEM)
+        )
+
+        print("=" * 65)
+        print("Extracao concluida com sucesso.")
+        print("=" * 65)
+
+        return self.V_nos, self.V_FEM
 
 
 
