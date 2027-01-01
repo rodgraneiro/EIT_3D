@@ -1,0 +1,194 @@
+teste,aprovado
+Frobenius simetrico versus vetor ponderado,True
+Frobenius-volume versus soma de volumes,True
+volumes uniformes: Frobenius-volume = Frobenius,True
+unitario Original: V.T V = I,True
+unitario Original: identidade da metrica propria B.T W B = I,True
+unitario Original: J escalada no subespaco estrutural e espectral,True
+unitario Original: JX verdadeiro consistente com dados e expansao modal,True
+unitario Original: energia observavel na metrica propria,True
+unitario Original: termos cruzados na metrica propria,True
+unitario Original: dados no subespaco observavel,True
+Original: bissecao do residuo,True
+unitario Original: Jx direto versus predicao espectral,True
+unitario Original: projecao na metrica propria preserva Jx,True
+unitario Original: Pitagoras na metrica da penalizacao,True
+unitario Original: erros diretos versus reduzidos (0),True
+unitario Original: residuo direto versus reduzido (0),True
+unitario Original: erros diretos versus reduzidos (1),True
+unitario Original: residuo direto versus reduzido (1),True
+unitario Original: estacionariedade ponderada,True
+Original: solucao ponderada versus primal e dual,True
+unitario Original: trade-off de Tikhonov,True
+unitario Frobenius: V.T V = I,True
+unitario Frobenius: identidade da metrica propria B.T W B = I,True
+unitario Frobenius: J escalada no subespaco estrutural e espectral,True
+unitario Frobenius: JX verdadeiro consistente com dados e expansao modal,True
+unitario Frobenius: energia observavel na metrica propria,True
+unitario Frobenius: termos cruzados na metrica propria,True
+unitario Frobenius: dados no subespaco observavel,True
+Frobenius: bissecao do residuo,True
+unitario Frobenius: Jx direto versus predicao espectral,True
+unitario Frobenius: projecao na metrica propria preserva Jx,True
+unitario Frobenius: Pitagoras na metrica da penalizacao,True
+unitario Frobenius: erros diretos versus reduzidos (0),True
+unitario Frobenius: residuo direto versus reduzido (0),True
+unitario Frobenius: erros diretos versus reduzidos (1),True
+unitario Frobenius: residuo direto versus reduzido (1),True
+unitario Frobenius: estacionariedade ponderada,True
+Frobenius: solucao ponderada versus primal e dual,True
+unitario Frobenius: trade-off de Tikhonov,True
+unitario Frobenius_volume: V.T V = I,True
+unitario Frobenius_volume: identidade da metrica propria B.T W B = I,True
+unitario Frobenius_volume: J escalada no subespaco estrutural e espectral,True
+unitario Frobenius_volume: JX verdadeiro consistente com dados e expansao modal,True
+unitario Frobenius_volume: energia observavel na metrica propria,True
+unitario Frobenius_volume: termos cruzados na metrica propria,True
+unitario Frobenius_volume: dados no subespaco observavel,True
+Frobenius_volume: bissecao do residuo,True
+unitario Frobenius_volume: Jx direto versus predicao espectral,True
+unitario Frobenius_volume: projecao na metrica propria preserva Jx,True
+unitario Frobenius_volume: Pitagoras na metrica da penalizacao,True
+unitario Frobenius_volume: erros diretos versus reduzidos (0),True
+unitario Frobenius_volume: residuo direto versus reduzido (0),True
+unitario Frobenius_volume: erros diretos versus reduzidos (1),True
+unitario Frobenius_volume: residuo direto versus reduzido (1),True
+unitario Frobenius_volume: estacionariedade ponderada,True
+Frobenius_volume: solucao ponderada versus primal e dual,True
+unitario Frobenius_volume: trade-off de Tikhonov,True
+Jacobiana previamente validada por FD,True
+Etapas 12.11 e 12.13 com testes aprovados,True
+"dimensoes, unidades e ordem da Jacobiana",True
+malha e topologia validas,True
+volumes e centroides coerentes,True
+"Caso C, contato e referencia SPD",True
+"protocolo Skip-3, 1 mA, 192 medidas na ordem original",True
+espectro original sem reparametrizacao,True
+posto 98 e valores singulares ordenados,True
+ortonormalidade de U e identidade espectral de R,True
+subespaco estrutural e ordem de medidas,True
+norma de J registrada coincide com espectro,True
+centroides e componentes das inclusoes,True
+P1_central: mesma referencia e ordem de medidas,True
+P1_central: inclusao P0 e direcao validas,True
+P1_central: dados FEM e linearizados coerentes,True
+P2_periferica: mesma referencia e ordem de medidas,True
+P2_periferica: inclusao P0 e direcao validas,True
+P2_periferica: dados FEM e linearizados coerentes,True
+P3_axial: mesma referencia e ordem de medidas,True
+P3_axial: inclusao P0 e direcao validas,True
+P3_axial: dados FEM e linearizados coerentes,True
+pesos de regularizacao positivos e finitos,True
+Original: escala das colunas coincide com D=W^(-1/2),True
+Original: posto estrutural e espectro,True
+"Original: U ortonormal, R.T R e subespaco",True
+Original: V.T V = I,True
+Original: identidade da metrica propria B.T W B = I,True
+Original: J escalada no subespaco estrutural e espectral,True
+Original: norma de Frobenius da matriz escalada,True
+Original: normas de linhas e colunas de J original,True
+Original: JX verdadeiro consistente com dados e expansao modal,True
+Original: energia observavel na metrica propria,True
+Original: termos cruzados na metrica propria,True
+Original: dados no subespaco observavel,True
+Original: residuo igual ao Original (todos os casos),True
+Original: trade-off de Tikhonov,True
+Original: Jx direto versus predicao espectral,True
+Original: projecao na metrica propria preserva Jx,True
+Original: Pitagoras na metrica da penalizacao,True
+Original: erros diretos versus reduzidos (0),True
+Original: residuo direto versus reduzido (0),True
+Original: erros diretos versus reduzidos (1),True
+Original: residuo direto versus reduzido (1),True
+Original: estacionariedade ponderada,True
+Etapa 12.14: testes aprovados e mesmos parametros,True
+P1_central: metodo Original reproduz Etapa 12.14,True
+P2_periferica: metodo Original reproduz Etapa 12.14,True
+P3_axial: metodo Original reproduz Etapa 12.14,True
+Original beta_fixo P1_central linear: metricas finitas,True
+Original beta_fixo P1_central FEM: metricas finitas,True
+Original beta_fixo P2_periferica linear: metricas finitas,True
+Original beta_fixo P2_periferica FEM: metricas finitas,True
+Original beta_fixo P3_axial linear: metricas finitas,True
+Original beta_fixo P3_axial FEM: metricas finitas,True
+Original residuo_igual P1_central linear: metricas finitas,True
+Original residuo_igual P1_central FEM: metricas finitas,True
+Original residuo_igual P2_periferica linear: metricas finitas,True
+Original residuo_igual P2_periferica FEM: metricas finitas,True
+Original residuo_igual P3_axial linear: metricas finitas,True
+Original residuo_igual P3_axial FEM: metricas finitas,True
+Frobenius: escala das colunas coincide com D=W^(-1/2),True
+Frobenius: posto estrutural e espectro,True
+"Frobenius: U ortonormal, R.T R e subespaco",True
+Frobenius: V.T V = I,True
+Frobenius: identidade da metrica propria B.T W B = I,True
+Frobenius: J escalada no subespaco estrutural e espectral,True
+Frobenius: norma de Frobenius da matriz escalada,True
+Frobenius: JX verdadeiro consistente com dados e expansao modal,True
+Frobenius: energia observavel na metrica propria,True
+Frobenius: termos cruzados na metrica propria,True
+Frobenius: dados no subespaco observavel,True
+Frobenius: residuo igual ao Original (todos os casos),True
+Frobenius: trade-off de Tikhonov,True
+Frobenius: Jx direto versus predicao espectral,True
+Frobenius: projecao na metrica propria preserva Jx,True
+Frobenius: Pitagoras na metrica da penalizacao,True
+Frobenius: erros diretos versus reduzidos (0),True
+Frobenius: residuo direto versus reduzido (0),True
+Frobenius: erros diretos versus reduzidos (1),True
+Frobenius: residuo direto versus reduzido (1),True
+Frobenius: estacionariedade ponderada,True
+Frobenius beta_fixo P1_central linear: metricas finitas,True
+Frobenius beta_fixo P1_central FEM: metricas finitas,True
+Frobenius beta_fixo P2_periferica linear: metricas finitas,True
+Frobenius beta_fixo P2_periferica FEM: metricas finitas,True
+Frobenius beta_fixo P3_axial linear: metricas finitas,True
+Frobenius beta_fixo P3_axial FEM: metricas finitas,True
+Frobenius residuo_igual P1_central linear: metricas finitas,True
+Frobenius residuo_igual P1_central FEM: metricas finitas,True
+Frobenius residuo_igual P2_periferica linear: metricas finitas,True
+Frobenius residuo_igual P2_periferica FEM: metricas finitas,True
+Frobenius residuo_igual P3_axial linear: metricas finitas,True
+Frobenius residuo_igual P3_axial FEM: metricas finitas,True
+Frobenius_volume: escala das colunas coincide com D=W^(-1/2),True
+Frobenius_volume: posto estrutural e espectro,True
+"Frobenius_volume: U ortonormal, R.T R e subespaco",True
+Frobenius_volume: V.T V = I,True
+Frobenius_volume: identidade da metrica propria B.T W B = I,True
+Frobenius_volume: J escalada no subespaco estrutural e espectral,True
+Frobenius_volume: norma de Frobenius da matriz escalada,True
+Frobenius_volume: JX verdadeiro consistente com dados e expansao modal,True
+Frobenius_volume: energia observavel na metrica propria,True
+Frobenius_volume: termos cruzados na metrica propria,True
+Frobenius_volume: dados no subespaco observavel,True
+Frobenius_volume: residuo igual ao Original (todos os casos),True
+Frobenius_volume: trade-off de Tikhonov,True
+Frobenius_volume: Jx direto versus predicao espectral,True
+Frobenius_volume: projecao na metrica propria preserva Jx,True
+Frobenius_volume: Pitagoras na metrica da penalizacao,True
+Frobenius_volume: erros diretos versus reduzidos (0),True
+Frobenius_volume: residuo direto versus reduzido (0),True
+Frobenius_volume: erros diretos versus reduzidos (1),True
+Frobenius_volume: residuo direto versus reduzido (1),True
+Frobenius_volume: estacionariedade ponderada,True
+Frobenius_volume beta_fixo P1_central linear: metricas finitas,True
+Frobenius_volume beta_fixo P1_central FEM: metricas finitas,True
+Frobenius_volume beta_fixo P2_periferica linear: metricas finitas,True
+Frobenius_volume beta_fixo P2_periferica FEM: metricas finitas,True
+Frobenius_volume beta_fixo P3_axial linear: metricas finitas,True
+Frobenius_volume beta_fixo P3_axial FEM: metricas finitas,True
+Frobenius_volume residuo_igual P1_central linear: metricas finitas,True
+Frobenius_volume residuo_igual P1_central FEM: metricas finitas,True
+Frobenius_volume residuo_igual P2_periferica linear: metricas finitas,True
+Frobenius_volume residuo_igual P2_periferica FEM: metricas finitas,True
+Frobenius_volume residuo_igual P3_axial linear: metricas finitas,True
+Frobenius_volume residuo_igual P3_axial FEM: metricas finitas,True
+P1_central XY: corte P0 valido,True
+P1_central XZ: corte P0 valido,True
+P1_central YZ: corte P0 valido,True
+P2_periferica XY: corte P0 valido,True
+P2_periferica XZ: corte P0 valido,True
+P2_periferica YZ: corte P0 valido,True
+P3_axial XY: corte P0 valido,True
+P3_axial XZ: corte P0 valido,True
+P3_axial YZ: corte P0 valido,True

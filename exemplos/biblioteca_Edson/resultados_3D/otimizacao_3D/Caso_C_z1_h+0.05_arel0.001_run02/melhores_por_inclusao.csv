@@ -1,0 +1,13 @@
+inclusao,metrica,configuracao,valor
+P1_central,erro_F_vol_pct,p1.5_piso0.01_lambda0,95.46857850223522
+P1_central,energia_rec_na_inclusao_F_vol_pct,p1.5_piso0.01_lambda0,17.0801623499435
+P1_central,distancia_centro_energia_mm,p1.5_piso0.1_lambda10,0.1479434931180368
+P1_central,ganho_contraste_F_vol,p1.5_piso0.01_lambda0,0.0625062135178019
+P2_periferica,erro_F_vol_pct,p1.5_piso0.1_lambda1,96.05775250953926
+P2_periferica,energia_rec_na_inclusao_F_vol_pct,p1.5_piso0.1_lambda0.1,17.60575213590168
+P2_periferica,distancia_centro_energia_mm,p0_piso0.05_lambda0,1.6825660128917956
+P2_periferica,ganho_contraste_F_vol,p2_piso0.05_lambda0,0.07478241409676964
+P3_axial,erro_F_vol_pct,p1.5_piso0.01_lambda0,99.5461572918519
+P3_axial,energia_rec_na_inclusao_F_vol_pct,p1.5_piso0.01_lambda0,7.149313596950344
+P3_axial,distancia_centro_energia_mm,p1.5_piso0.01_lambda0,33.11485634359695
+P3_axial,ganho_contraste_F_vol,p1.5_piso0.01_lambda0,0.0061780778062541335

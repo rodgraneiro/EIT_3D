@@ -1,0 +1,171 @@
+teste,aprovado
+tensor simetrico com norma de Frobenius unitaria,True
+afinidade da montagem volumetrica e GND,True
+rejeicao de tensor nao positivo definido,True
+identidade de incremento h=0.001,True
+identidade de incremento h=0.0005,True
+identidade de incremento h=0.00025,True
+resto de ordem dois em exemplo conhecido,True
+erro relativo de ordem um em exemplo conhecido,True
+Etapa 12.9 validada por diferencas finitas,True
+parametros e ordem da Jacobiana,True
+condutividade de referencia Caso C,True
+impedancias de contato fixas e positivas,True
+dados anteriores finitos e dimensoes consistentes,True
+"base: mesma malha, ordem de nos e tetraedros",True
+base: volumes e centroides consistentes,True
+base: mesmos eletrodos e GND,True
+base: mesmas correntes e padroes,True
+base: mesmas 192 medidas diferenciais passivas,True
+base: simetria e solucao FEM de referencia,True
+d0 reproduz as diferencas diretas dos eletrodos,True
+d0 reproduz as medidas salvas da Etapa 12.9,True
+V de referencia reproduz os potenciais salvos,True
+V salvo atende ao sistema de referencia,True
+P1_central: inclusao P0 nao vazia e sem sobreposicao,True
+P2_periferica: inclusao P0 nao vazia e sem sobreposicao,True
+P3_axial: inclusao P0 nao vazia e sem sobreposicao,True
+todas as amplitudes configuradas preservam SPD,True
+normas da J reproduzem metadados (colunas e linhas),True
+P1_central: resposta linear nao nula,True
+P2_periferica: resposta linear nao nula,True
+P3_axial: resposta linear nao nula,True
+P1_central: tangente direta concorda com J,True
+P2_periferica: tangente direta concorda com J,True
+P3_axial: tangente direta concorda com J,True
+P1_central h=+0.0125: tensor perturbado SPD,True
+P1_central h=+0.0125: montagem afim e simetria,True
+P1_central h=+0.0125: residuos e GND,True
+P1_central h=+0.0125: reciprocidade eletrica,True
+P1_central h=+0.0125: incremento exato versus subtracao direta,True
+P1_central h=+0.0125: mudancas finitas e nao nulas,True
+P1_central h=+0.025: tensor perturbado SPD,True
+P1_central h=+0.025: montagem afim e simetria,True
+P1_central h=+0.025: residuos e GND,True
+P1_central h=+0.025: reciprocidade eletrica,True
+P1_central h=+0.025: incremento exato versus subtracao direta,True
+P1_central h=+0.025: mudancas finitas e nao nulas,True
+P1_central h=+0.05: tensor perturbado SPD,True
+P1_central h=+0.05: montagem afim e simetria,True
+P1_central h=+0.05: residuos e GND,True
+P1_central h=+0.05: reciprocidade eletrica,True
+P1_central h=+0.05: incremento exato versus subtracao direta,True
+P1_central h=+0.05: mudancas finitas e nao nulas,True
+P1_central h=+0.1: tensor perturbado SPD,True
+P1_central h=+0.1: montagem afim e simetria,True
+P1_central h=+0.1: residuos e GND,True
+P1_central h=+0.1: reciprocidade eletrica,True
+P1_central h=+0.1: incremento exato versus subtracao direta,True
+P1_central h=+0.1: mudancas finitas e nao nulas,True
+P1_central h=+0.2: tensor perturbado SPD,True
+P1_central h=+0.2: montagem afim e simetria,True
+P1_central h=+0.2: residuos e GND,True
+P1_central h=+0.2: reciprocidade eletrica,True
+P1_central h=+0.2: incremento exato versus subtracao direta,True
+P1_central h=+0.2: mudancas finitas e nao nulas,True
+P1_central h=+0.4: tensor perturbado SPD,True
+P1_central h=+0.4: montagem afim e simetria,True
+P1_central h=+0.4: residuos e GND,True
+P1_central h=+0.4: reciprocidade eletrica,True
+P1_central h=+0.4: incremento exato versus subtracao direta,True
+P1_central h=+0.4: mudancas finitas e nao nulas,True
+P1_central h=+0.8: tensor perturbado SPD,True
+P1_central h=+0.8: montagem afim e simetria,True
+P1_central h=+0.8: residuos e GND,True
+P1_central h=+0.8: reciprocidade eletrica,True
+P1_central h=+0.8: incremento exato versus subtracao direta,True
+P1_central h=+0.8: mudancas finitas e nao nulas,True
+P2_periferica h=+0.0125: tensor perturbado SPD,True
+P2_periferica h=+0.0125: montagem afim e simetria,True
+P2_periferica h=+0.0125: residuos e GND,True
+P2_periferica h=+0.0125: reciprocidade eletrica,True
+P2_periferica h=+0.0125: incremento exato versus subtracao direta,True
+P2_periferica h=+0.0125: mudancas finitas e nao nulas,True
+P2_periferica h=+0.025: tensor perturbado SPD,True
+P2_periferica h=+0.025: montagem afim e simetria,True
+P2_periferica h=+0.025: residuos e GND,True
+P2_periferica h=+0.025: reciprocidade eletrica,True
+P2_periferica h=+0.025: incremento exato versus subtracao direta,True
+P2_periferica h=+0.025: mudancas finitas e nao nulas,True
+P2_periferica h=+0.05: tensor perturbado SPD,True
+P2_periferica h=+0.05: montagem afim e simetria,True
+P2_periferica h=+0.05: residuos e GND,True
+P2_periferica h=+0.05: reciprocidade eletrica,True
+P2_periferica h=+0.05: incremento exato versus subtracao direta,True
+P2_periferica h=+0.05: mudancas finitas e nao nulas,True
+P2_periferica h=+0.1: tensor perturbado SPD,True
+P2_periferica h=+0.1: montagem afim e simetria,True
+P2_periferica h=+0.1: residuos e GND,True
+P2_periferica h=+0.1: reciprocidade eletrica,True
+P2_periferica h=+0.1: incremento exato versus subtracao direta,True
+P2_periferica h=+0.1: mudancas finitas e nao nulas,True
+P2_periferica h=+0.2: tensor perturbado SPD,True
+P2_periferica h=+0.2: montagem afim e simetria,True
+P2_periferica h=+0.2: residuos e GND,True
+P2_periferica h=+0.2: reciprocidade eletrica,True
+P2_periferica h=+0.2: incremento exato versus subtracao direta,True
+P2_periferica h=+0.2: mudancas finitas e nao nulas,True
+P2_periferica h=+0.4: tensor perturbado SPD,True
+P2_periferica h=+0.4: montagem afim e simetria,True
+P2_periferica h=+0.4: residuos e GND,True
+P2_periferica h=+0.4: reciprocidade eletrica,True
+P2_periferica h=+0.4: incremento exato versus subtracao direta,True
+P2_periferica h=+0.4: mudancas finitas e nao nulas,True
+P2_periferica h=+0.8: tensor perturbado SPD,True
+P2_periferica h=+0.8: montagem afim e simetria,True
+P2_periferica h=+0.8: residuos e GND,True
+P2_periferica h=+0.8: reciprocidade eletrica,True
+P2_periferica h=+0.8: incremento exato versus subtracao direta,True
+P2_periferica h=+0.8: mudancas finitas e nao nulas,True
+"remontagem: mesma malha, ordem de nos e tetraedros",True
+remontagem: volumes e centroides consistentes,True
+remontagem: mesmos eletrodos e GND,True
+remontagem: mesmas correntes e padroes,True
+remontagem: mesmas 192 medidas diferenciais passivas,True
+remontagem: simetria e solucao FEM de referencia,True
+remontagem completa reproduz K perturbada,True
+remontagem completa reproduz variacao de medidas,True
+P3_axial h=+0.0125: tensor perturbado SPD,True
+P3_axial h=+0.0125: montagem afim e simetria,True
+P3_axial h=+0.0125: residuos e GND,True
+P3_axial h=+0.0125: reciprocidade eletrica,True
+P3_axial h=+0.0125: incremento exato versus subtracao direta,True
+P3_axial h=+0.0125: mudancas finitas e nao nulas,True
+P3_axial h=+0.025: tensor perturbado SPD,True
+P3_axial h=+0.025: montagem afim e simetria,True
+P3_axial h=+0.025: residuos e GND,True
+P3_axial h=+0.025: reciprocidade eletrica,True
+P3_axial h=+0.025: incremento exato versus subtracao direta,True
+P3_axial h=+0.025: mudancas finitas e nao nulas,True
+P3_axial h=+0.05: tensor perturbado SPD,True
+P3_axial h=+0.05: montagem afim e simetria,True
+P3_axial h=+0.05: residuos e GND,True
+P3_axial h=+0.05: reciprocidade eletrica,True
+P3_axial h=+0.05: incremento exato versus subtracao direta,True
+P3_axial h=+0.05: mudancas finitas e nao nulas,True
+P3_axial h=+0.1: tensor perturbado SPD,True
+P3_axial h=+0.1: montagem afim e simetria,True
+P3_axial h=+0.1: residuos e GND,True
+P3_axial h=+0.1: reciprocidade eletrica,True
+P3_axial h=+0.1: incremento exato versus subtracao direta,True
+P3_axial h=+0.1: mudancas finitas e nao nulas,True
+P3_axial h=+0.2: tensor perturbado SPD,True
+P3_axial h=+0.2: montagem afim e simetria,True
+P3_axial h=+0.2: residuos e GND,True
+P3_axial h=+0.2: reciprocidade eletrica,True
+P3_axial h=+0.2: incremento exato versus subtracao direta,True
+P3_axial h=+0.2: mudancas finitas e nao nulas,True
+P3_axial h=+0.4: tensor perturbado SPD,True
+P3_axial h=+0.4: montagem afim e simetria,True
+P3_axial h=+0.4: residuos e GND,True
+P3_axial h=+0.4: reciprocidade eletrica,True
+P3_axial h=+0.4: incremento exato versus subtracao direta,True
+P3_axial h=+0.4: mudancas finitas e nao nulas,True
+P3_axial h=+0.8: tensor perturbado SPD,True
+P3_axial h=+0.8: montagem afim e simetria,True
+P3_axial h=+0.8: residuos e GND,True
+P3_axial h=+0.8: reciprocidade eletrica,True
+P3_axial h=+0.8: incremento exato versus subtracao direta,True
+P3_axial h=+0.8: mudancas finitas e nao nulas,True
+todos os casos de amplitude executados,True
+contagem esperada de fatoracoes,True

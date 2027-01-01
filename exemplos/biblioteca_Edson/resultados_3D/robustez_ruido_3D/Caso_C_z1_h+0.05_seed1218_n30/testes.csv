@@ -1,0 +1,200 @@
+teste,aprovado
+discrepancia projetada e limite nulo,True
+solucao primal versus dual,True
+decomposicao ortogonal do ruido,True
+certificado SPD e autovalor exato quando necessario,True
+certificado SPD positivo,True
+"ruido reproduzivel, escalonado e pareado",True
+"ruido branco: media, variancia e covariancia",True
+Jacobiana previamente validada por FD,True
+Etapas 12.11 e 12.13 com testes aprovados,True
+"dimensoes, unidades e ordem da Jacobiana",True
+malha e topologia validas,True
+volumes e centroides coerentes,True
+"Caso C, contato e referencia SPD",True
+"protocolo Skip-3, 1 mA, 192 medidas na ordem original",True
+espectro original sem reparametrizacao,True
+posto 98 e valores singulares ordenados,True
+ortonormalidade de U e identidade espectral de R,True
+subespaco estrutural e ordem de medidas,True
+norma de J registrada coincide com espectro,True
+centroides e componentes das inclusoes,True
+P1_central: mesma referencia e ordem de medidas,True
+P1_central: inclusao P0 e direcao validas,True
+P1_central: dados FEM e linearizados coerentes,True
+P2_periferica: mesma referencia e ordem de medidas,True
+P2_periferica: inclusao P0 e direcao validas,True
+P2_periferica: dados FEM e linearizados coerentes,True
+P3_axial: mesma referencia e ordem de medidas,True
+P3_axial: inclusao P0 e direcao validas,True
+P3_axial: dados FEM e linearizados coerentes,True
+faces manifold (1 ou 2 proprietarios),True
+geometria das faces internas,True
+"L simetrica, PSD e constante no nucleo",True
+contagem e conectividade das faces,True
+normas de todas as linhas e colunas de J,True
+J no subespaco estrutural,True
+Jx verdadeiro reproduz dados lineares,True
+dados lineares e FEM no subespaco estrutural,True
+12.17: testes aprovados e mesma referencia,True
+12.17: grafo e sensibilidade reproduzidos,True
+12.17: configuracao selecionada esperada,True
+Original: diagonal positiva e simetria K,True
+Original: WZ=B.T,True
+Original: simetria Gram dual,True
+Original: Gram positivo no subespaco estrutural,True
+Original: posto preservado,True
+Original beta_fixo: equacoes normais,True
+Original beta_fixo: residuo direto,True
+Original residuo_igual: equacoes normais,True
+Original residuo_igual: residuo direto,True
+Original: alvo limpo reproduzido,True
+Original: espectro 12.17 reproduzido,True
+Original: residuos alvo 12.17 reproduzidos,True
+Original P1_central: verdade/metadata da 12.16,True
+Original P1_central beta_fixo linear: dados/beta da 12.16,True
+Original P1_central beta_fixo FEM: dados/beta da 12.16,True
+Original P1_central residuo_igual linear: dados/beta da 12.16,True
+Original P1_central residuo_igual FEM: dados/beta da 12.16,True
+Original P2_periferica: verdade/metadata da 12.16,True
+Original P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Original P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Original P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Original P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Original P3_axial: verdade/metadata da 12.16,True
+Original P3_axial beta_fixo linear: dados/beta da 12.16,True
+Original P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Original P3_axial residuo_igual linear: dados/beta da 12.16,True
+Original P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Original: espectro da 12.16,True
+Original: campos da 12.16,True
+Original P1_central FEM congelado: base sem ruido,True
+Original P1_central FEM discrepancia: base sem ruido,True
+Original ruido_congelado: equacoes normais,True
+Original congelado: via direta e reduzida,True
+Original ruido_discrepancia: equacoes normais,True
+Original discrepancia: via direta e reduzida,True
+Original P2_periferica FEM congelado: base sem ruido,True
+Original P2_periferica FEM discrepancia: base sem ruido,True
+Original P3_axial FEM congelado: base sem ruido,True
+Original P3_axial FEM discrepancia: base sem ruido,True
+Original: equacao dual em todos casos finitos,True
+Original: discrepancia atingida em casos nao nulos,True
+Original: metricas finitas (exceto indefinidas explicitamente),True
+Combinada_1216: diagonal positiva e simetria K,True
+Combinada_1216: WZ=B.T,True
+Combinada_1216: simetria Gram dual,True
+Combinada_1216: Gram positivo no subespaco estrutural,True
+Combinada_1216: posto preservado,True
+Combinada_1216 beta_fixo: equacoes normais,True
+Combinada_1216 beta_fixo: residuo direto,True
+Combinada_1216 residuo_igual: equacoes normais,True
+Combinada_1216 residuo_igual: residuo direto,True
+Combinada_1216: alvo limpo reproduzido,True
+Combinada_1216: espectro 12.17 reproduzido,True
+Combinada_1216: residuos alvo 12.17 reproduzidos,True
+Combinada_1216 P1_central: verdade/metadata da 12.16,True
+Combinada_1216 P1_central beta_fixo linear: dados/beta da 12.16,True
+Combinada_1216 P1_central beta_fixo FEM: dados/beta da 12.16,True
+Combinada_1216 P1_central residuo_igual linear: dados/beta da 12.16,True
+Combinada_1216 P1_central residuo_igual FEM: dados/beta da 12.16,True
+Combinada_1216 P2_periferica: verdade/metadata da 12.16,True
+Combinada_1216 P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Combinada_1216 P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Combinada_1216 P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Combinada_1216 P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Combinada_1216 P3_axial: verdade/metadata da 12.16,True
+Combinada_1216 P3_axial beta_fixo linear: dados/beta da 12.16,True
+Combinada_1216 P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Combinada_1216 P3_axial residuo_igual linear: dados/beta da 12.16,True
+Combinada_1216 P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Combinada_1216: espectro da 12.16,True
+Combinada_1216: campos da 12.16,True
+Combinada_1216 P1_central FEM congelado: base sem ruido,True
+Combinada_1216 P1_central FEM discrepancia: base sem ruido,True
+Combinada_1216 ruido_congelado: equacoes normais,True
+Combinada_1216 congelado: via direta e reduzida,True
+Combinada_1216 ruido_discrepancia: equacoes normais,True
+Combinada_1216 discrepancia: via direta e reduzida,True
+Combinada_1216 P2_periferica FEM congelado: base sem ruido,True
+Combinada_1216 P2_periferica FEM discrepancia: base sem ruido,True
+Combinada_1216 P3_axial FEM congelado: base sem ruido,True
+Combinada_1216 P3_axial FEM discrepancia: base sem ruido,True
+Combinada_1216: equacao dual em todos casos finitos,True
+Combinada_1216: discrepancia atingida em casos nao nulos,True
+Combinada_1216: metricas finitas (exceto indefinidas explicitamente),True
+Selecionada_1217: diagonal positiva e simetria K,True
+Selecionada_1217: WZ=B.T,True
+Selecionada_1217: simetria Gram dual,True
+Selecionada_1217: Gram positivo no subespaco estrutural,True
+Selecionada_1217: posto preservado,True
+Selecionada_1217 beta_fixo: equacoes normais,True
+Selecionada_1217 beta_fixo: residuo direto,True
+Selecionada_1217 residuo_igual: equacoes normais,True
+Selecionada_1217 residuo_igual: residuo direto,True
+Selecionada_1217: alvo limpo reproduzido,True
+Selecionada_1217: espectro 12.17 reproduzido,True
+Selecionada_1217: residuos alvo 12.17 reproduzidos,True
+Selecionada_1217 P1_central: verdade/metadata da 12.16,True
+Selecionada_1217 P1_central beta_fixo linear: dados/beta da 12.16,True
+Selecionada_1217 P1_central beta_fixo FEM: dados/beta da 12.16,True
+Selecionada_1217 P1_central residuo_igual linear: dados/beta da 12.16,True
+Selecionada_1217 P1_central residuo_igual FEM: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica: verdade/metadata da 12.16,True
+Selecionada_1217 P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Selecionada_1217 P3_axial: verdade/metadata da 12.16,True
+Selecionada_1217 P3_axial beta_fixo linear: dados/beta da 12.16,True
+Selecionada_1217 P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Selecionada_1217 P3_axial residuo_igual linear: dados/beta da 12.16,True
+Selecionada_1217 P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Selecionada_1217: espectro da 12.16,True
+Selecionada_1217: campos da 12.16,True
+Selecionada_1217 P1_central FEM congelado: base sem ruido,True
+Selecionada_1217 P1_central FEM discrepancia: base sem ruido,True
+Selecionada_1217 ruido_congelado: equacoes normais,True
+Selecionada_1217 congelado: via direta e reduzida,True
+Selecionada_1217 ruido_discrepancia: equacoes normais,True
+Selecionada_1217 discrepancia: via direta e reduzida,True
+Selecionada_1217 P2_periferica FEM congelado: base sem ruido,True
+Selecionada_1217 P2_periferica FEM discrepancia: base sem ruido,True
+Selecionada_1217 P3_axial FEM congelado: base sem ruido,True
+Selecionada_1217 P3_axial FEM discrepancia: base sem ruido,True
+Selecionada_1217: equacao dual em todos casos finitos,True
+Selecionada_1217: discrepancia atingida em casos nao nulos,True
+Selecionada_1217: metricas finitas (exceto indefinidas explicitamente),True
+Alternativa_lambda1: diagonal positiva e simetria K,True
+Alternativa_lambda1: WZ=B.T,True
+Alternativa_lambda1: simetria Gram dual,True
+Alternativa_lambda1: Gram positivo no subespaco estrutural,True
+Alternativa_lambda1: posto preservado,True
+Alternativa_lambda1 beta_fixo: equacoes normais,True
+Alternativa_lambda1 beta_fixo: residuo direto,True
+Alternativa_lambda1 residuo_igual: equacoes normais,True
+Alternativa_lambda1 residuo_igual: residuo direto,True
+Alternativa_lambda1: alvo limpo reproduzido,True
+Alternativa_lambda1: espectro 12.17 reproduzido,True
+Alternativa_lambda1: residuos alvo 12.17 reproduzidos,True
+Alternativa_lambda1 P1_central linear: erro e beta 12.17,True
+Alternativa_lambda1 P1_central FEM: erro e beta 12.17,True
+Alternativa_lambda1 P2_periferica linear: erro e beta 12.17,True
+Alternativa_lambda1 P2_periferica FEM: erro e beta 12.17,True
+Alternativa_lambda1 P3_axial linear: erro e beta 12.17,True
+Alternativa_lambda1 P3_axial FEM: erro e beta 12.17,True
+Alternativa_lambda1 P1_central FEM congelado: base sem ruido,True
+Alternativa_lambda1 P1_central FEM discrepancia: base sem ruido,True
+Alternativa_lambda1 ruido_congelado: equacoes normais,True
+Alternativa_lambda1 congelado: via direta e reduzida,True
+Alternativa_lambda1 ruido_discrepancia: equacoes normais,True
+Alternativa_lambda1 discrepancia: via direta e reduzida,True
+Alternativa_lambda1 P2_periferica FEM congelado: base sem ruido,True
+Alternativa_lambda1 P2_periferica FEM discrepancia: base sem ruido,True
+Alternativa_lambda1 P3_axial FEM congelado: base sem ruido,True
+Alternativa_lambda1 P3_axial FEM discrepancia: base sem ruido,True
+Alternativa_lambda1: equacao dual em todos casos finitos,True
+Alternativa_lambda1: discrepancia atingida em casos nao nulos,True
+Alternativa_lambda1: metricas finitas (exceto indefinidas explicitamente),True
+contagem de casos por metodo/criterio e pareamento,True
+"estatisticas, pareamento e figuras salvos",True

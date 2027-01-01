@@ -1,0 +1,76 @@
+teste,aprovado
+unitario: solucao modal versus dual e primal em problema pequeno,True
+unitario: equacoes normais,True
+unitario: nucleo e projecao observavel,True
+unitario: identidade de Pitagoras no espaco de parametros,True
+unitario: recuperacao exata no subespaco observavel quando alpha tende a zero,True
+unitario: norma tensorial de Frobenius,True
+unitario: corte triangular,True
+unitario: plano exterior,True
+unitario: face coplanar compartilhada: traco positivo,True
+unitario: corte quadrilateral,True
+unitario: normas de todas as linhas e colunas reproduzidas,True
+unitario: J no subespaco estrutural de medidas,True
+unitario: V.T V = I (todos os modos retidos),True
+unitario: JX reproduz a expansao modal,True
+unitario: energia observavel nao excede energia verdadeira,True
+unitario: dados no subespaco observavel (sem ruido),True
+unitario: trade-off Tikhonov: residuo cresce e norma diminui,True
+unitario: reconstrucoes finitas,True
+unitario: J vezes reconstrucao concorda com predicao espectral,True
+unitario: projecao observavel preserva Jx verdadeiro,True
+unitario: erro de parametros direto versus identidade de Pitagoras,True
+unitario: estacionariedade de Tikhonov para todos os casos,True
+unitario: pipeline em blocos versus solucao dual,True
+Jacobiana previamente validada por FD,True
+Etapas 12.11 e 12.13 com testes aprovados,True
+"dimensoes, unidades e ordem da Jacobiana",True
+malha e topologia validas,True
+volumes e centroides coerentes,True
+"Caso C, contato e referencia SPD",True
+"protocolo Skip-3, 1 mA, 192 medidas na ordem original",True
+espectro original sem reparametrizacao,True
+posto 98 e valores singulares ordenados,True
+ortonormalidade de U e identidade espectral de R,True
+subespaco estrutural e ordem de medidas,True
+norma de J registrada coincide com espectro,True
+centroides e componentes das inclusoes,True
+P1_central: mesma referencia e ordem de medidas,True
+P1_central: inclusao P0 e direcao validas,True
+P1_central: dados FEM e linearizados coerentes,True
+P2_periferica: mesma referencia e ordem de medidas,True
+P2_periferica: inclusao P0 e direcao validas,True
+P2_periferica: dados FEM e linearizados coerentes,True
+P3_axial: mesma referencia e ordem de medidas,True
+P3_axial: inclusao P0 e direcao validas,True
+P3_axial: dados FEM e linearizados coerentes,True
+normas de todas as linhas e colunas reproduzidas,True
+J no subespaco estrutural de medidas,True
+V.T V = I (todos os modos retidos),True
+JX reproduz a expansao modal,True
+P1_central: J delta sigma verdadeiro reproduz dados lineares salvos,True
+P2_periferica: J delta sigma verdadeiro reproduz dados lineares salvos,True
+P3_axial: J delta sigma verdadeiro reproduz dados lineares salvos,True
+energia observavel nao excede energia verdadeira,True
+dados no subespaco observavel (sem ruido),True
+trade-off Tikhonov: residuo cresce e norma diminui,True
+reconstrucoes finitas,True
+J vezes reconstrucao concorda com predicao espectral,True
+projecao observavel preserva Jx verdadeiro,True
+erro de parametros direto versus identidade de Pitagoras,True
+estacionariedade de Tikhonov para todos os casos,True
+P1_central linear: metricas e autovalores finitos,True
+P1_central FEM: metricas e autovalores finitos,True
+P2_periferica linear: metricas e autovalores finitos,True
+P2_periferica FEM: metricas e autovalores finitos,True
+P3_axial linear: metricas e autovalores finitos,True
+P3_axial FEM: metricas e autovalores finitos,True
+P1_central XY: corte P0 valido,True
+P1_central XZ: corte P0 valido,True
+P1_central YZ: corte P0 valido,True
+P2_periferica XY: corte P0 valido,True
+P2_periferica XZ: corte P0 valido,True
+P2_periferica YZ: corte P0 valido,True
+P3_axial XY: corte P0 valido,True
+P3_axial XZ: corte P0 valido,True
+P3_axial YZ: corte P0 valido,True

@@ -220,3 +220,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# Resultados computacionais volumosos da TIE 3D
+/exemplos/biblioteca_Edson/resultados_3D/**/*.npy
+/exemplos/biblioteca_Edson/resultados_3D/**/*.npz
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc

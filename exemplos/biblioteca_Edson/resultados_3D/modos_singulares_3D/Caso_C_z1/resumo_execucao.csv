@@ -1,0 +1,2 @@
+testes_aprovados,testes_total,modos,escala_assinada,limite_assinado,magnitude_min,magnitude_max,escala_magnitude,tempo_s
+72,72,1;2;3;4;5;6,symlog,0.08284139921845116,9.860187401951156e-09,0.13742369072597047,log,174.08418800000072

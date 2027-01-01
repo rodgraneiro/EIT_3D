@@ -1,0 +1,35 @@
+teste,aprovado
+QR em blocos vs SVD direta,True
+posto conhecido 8,True
+preservacao da norma de Frobenius,True
+reconstrucao R e ortogonalidade,True
+QR em blocos com escala de colunas,True
+posto inteiro conhecido,True
+posto estrutural Skip-3/passivos = 98,True
+mapa estrutural reproduz respostas reciprocas,True
+Jacobiana da Etapa 12.9 validada por FD,True
+dimensoes e ordem dos parametros,True
+volumes e condutividades finitos,True
+padroes Skip-3 conforme referencia,True
+matriz de correntes e pares circulares,True
+192 medidas passivas na ordem original,True
+metadados normas das colunas,True
+posto exato e numerico do mapa estrutural,True
+Original: norma preservada,True
+Original: SVD de R,True
+Original: consistencia estrutural,True
+Original: norma F reproduzida via metadados,True
+Frobenius: norma preservada,True
+Frobenius: SVD de R,True
+Frobenius: consistencia estrutural,True
+Frobenius: norma F reproduzida via metadados,True
+Relativa: norma preservada,True
+Relativa: SVD de R,True
+Relativa: consistencia estrutural,True
+Relativa: norma F reproduzida via metadados,True
+Frobenius_volume: norma preservada,True
+Frobenius_volume: SVD de R,True
+Frobenius_volume: consistencia estrutural,True
+Frobenius_volume: norma F reproduzida via metadados,True
+modos direitos dominantes: J V = U s,True
+modos direitos dominantes ortonormais,True

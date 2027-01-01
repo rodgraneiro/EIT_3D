@@ -1,0 +1,243 @@
+teste,aprovado
+unitario faces manifold (1 ou 2 proprietarios),True
+unitario geometria das faces internas,True
+"unitario L simetrica, PSD e constante no nucleo",True
+unitario contagem e conectividade das faces,True
+face area 1/2 e distancia 1/2,True
+L normalizada analitica,True
+peso sensibilidade normalizado e escala invariante,True
+p=0 equivale a massa sem compensacao,True
+sensibilidade Kelvin invariante por rotacao,True
+unitario Original: diagonal positiva e simetria K,True
+unitario Original: WZ=B.T,True
+unitario Original: simetria Gram dual,True
+unitario Original: Gram positivo no subespaco estrutural,True
+Original: primal versus dual,True
+Original: SPD W,True
+Original: residuo direto,True
+Original: residuo equivalente,True
+Original: erro reduzido,True
+unitario Frobenius: diagonal positiva e simetria K,True
+unitario Frobenius: WZ=B.T,True
+unitario Frobenius: simetria Gram dual,True
+unitario Frobenius: Gram positivo no subespaco estrutural,True
+Frobenius: primal versus dual,True
+Frobenius: SPD W,True
+Frobenius: residuo direto,True
+Frobenius: residuo equivalente,True
+Frobenius: erro reduzido,True
+unitario Frobenius_volume: diagonal positiva e simetria K,True
+unitario Frobenius_volume: WZ=B.T,True
+unitario Frobenius_volume: simetria Gram dual,True
+unitario Frobenius_volume: Gram positivo no subespaco estrutural,True
+Frobenius_volume: primal versus dual,True
+Frobenius_volume: SPD W,True
+Frobenius_volume: residuo direto,True
+Frobenius_volume: residuo equivalente,True
+Frobenius_volume: erro reduzido,True
+unitario Sensibilidade: diagonal positiva e simetria K,True
+unitario Sensibilidade: WZ=B.T,True
+unitario Sensibilidade: simetria Gram dual,True
+unitario Sensibilidade: Gram positivo no subespaco estrutural,True
+Sensibilidade: primal versus dual,True
+Sensibilidade: SPD W,True
+Sensibilidade: residuo direto,True
+Sensibilidade: residuo equivalente,True
+Sensibilidade: erro reduzido,True
+unitario Espacial: diagonal positiva e simetria K,True
+unitario Espacial: WZ=B.T,True
+unitario Espacial: simetria Gram dual,True
+unitario Espacial: Gram positivo no subespaco estrutural,True
+Espacial: primal versus dual,True
+Espacial: SPD W,True
+Espacial: residuo direto,True
+Espacial: residuo equivalente,True
+Espacial: erro reduzido,True
+unitario Combinada: diagonal positiva e simetria K,True
+unitario Combinada: WZ=B.T,True
+unitario Combinada: simetria Gram dual,True
+unitario Combinada: Gram positivo no subespaco estrutural,True
+Combinada: primal versus dual,True
+Combinada: SPD W,True
+Combinada: residuo direto,True
+Combinada: residuo equivalente,True
+Combinada: erro reduzido,True
+Jacobiana previamente validada por FD,True
+Etapas 12.11 e 12.13 com testes aprovados,True
+"dimensoes, unidades e ordem da Jacobiana",True
+malha e topologia validas,True
+volumes e centroides coerentes,True
+"Caso C, contato e referencia SPD",True
+"protocolo Skip-3, 1 mA, 192 medidas na ordem original",True
+espectro original sem reparametrizacao,True
+posto 98 e valores singulares ordenados,True
+ortonormalidade de U e identidade espectral de R,True
+subespaco estrutural e ordem de medidas,True
+norma de J registrada coincide com espectro,True
+centroides e componentes das inclusoes,True
+P1_central: mesma referencia e ordem de medidas,True
+P1_central: inclusao P0 e direcao validas,True
+P1_central: dados FEM e linearizados coerentes,True
+P2_periferica: mesma referencia e ordem de medidas,True
+P2_periferica: inclusao P0 e direcao validas,True
+P2_periferica: dados FEM e linearizados coerentes,True
+P3_axial: mesma referencia e ordem de medidas,True
+P3_axial: inclusao P0 e direcao validas,True
+P3_axial: dados FEM e linearizados coerentes,True
+faces manifold (1 ou 2 proprietarios),True
+geometria das faces internas,True
+"L simetrica, PSD e constante no nucleo",True
+contagem e conectividade das faces,True
+normas de todas as linhas e colunas de J,True
+J no subespaco estrutural,True
+Jx verdadeiro reproduz dados lineares,True
+dados lineares e FEM no subespaco estrutural,True
+pesos sensibilidade finitos positivos normalizados,True
+Original: diagonal positiva e simetria K,True
+Original: WZ=B.T,True
+Original: simetria Gram dual,True
+Original: Gram positivo no subespaco estrutural,True
+Original: residuos equivalentes,True
+Original: trade-off residuo cresce e norma penalizada diminui,True
+Original beta_fixo: equacoes normais,True
+Original beta_fixo: residuo predito versus direto,True
+Original beta_fixo: erro F-vol reduzido versus direto,True
+Original beta_fixo: metricas finitas,True
+Original residuo_igual: equacoes normais,True
+Original residuo_igual: residuo predito versus direto,True
+Original residuo_igual: erro F-vol reduzido versus direto,True
+Original residuo_igual: metricas finitas,True
+espectro Original reproduz Etapa 12.11,True
+Original: mesma referencia da Etapa 12.15,True
+Original beta_fixo P1_central linear: dados 12.15,True
+Original beta_fixo P1_central FEM: dados 12.15,True
+Original residuo_igual P1_central linear: dados 12.15,True
+Original residuo_igual P1_central FEM: dados 12.15,True
+Original beta_fixo P2_periferica linear: dados 12.15,True
+Original beta_fixo P2_periferica FEM: dados 12.15,True
+Original residuo_igual P2_periferica linear: dados 12.15,True
+Original residuo_igual P2_periferica FEM: dados 12.15,True
+Original beta_fixo P3_axial linear: dados 12.15,True
+Original beta_fixo P3_axial FEM: dados 12.15,True
+Original residuo_igual P3_axial linear: dados 12.15,True
+Original residuo_igual P3_axial FEM: dados 12.15,True
+Original: reproduz campos da Etapa 12.15,True
+Original beta_fixo: predicao J original,True
+Original residuo_igual: predicao J original,True
+Frobenius: diagonal positiva e simetria K,True
+Frobenius: WZ=B.T,True
+Frobenius: simetria Gram dual,True
+Frobenius: Gram positivo no subespaco estrutural,True
+Frobenius: residuos equivalentes,True
+Frobenius: trade-off residuo cresce e norma penalizada diminui,True
+Frobenius beta_fixo: equacoes normais,True
+Frobenius beta_fixo: residuo predito versus direto,True
+Frobenius beta_fixo: erro F-vol reduzido versus direto,True
+Frobenius beta_fixo: metricas finitas,True
+Frobenius residuo_igual: equacoes normais,True
+Frobenius residuo_igual: residuo predito versus direto,True
+Frobenius residuo_igual: erro F-vol reduzido versus direto,True
+Frobenius residuo_igual: metricas finitas,True
+Frobenius: mesma referencia da Etapa 12.15,True
+Frobenius beta_fixo P1_central linear: dados 12.15,True
+Frobenius beta_fixo P1_central FEM: dados 12.15,True
+Frobenius residuo_igual P1_central linear: dados 12.15,True
+Frobenius residuo_igual P1_central FEM: dados 12.15,True
+Frobenius beta_fixo P2_periferica linear: dados 12.15,True
+Frobenius beta_fixo P2_periferica FEM: dados 12.15,True
+Frobenius residuo_igual P2_periferica linear: dados 12.15,True
+Frobenius residuo_igual P2_periferica FEM: dados 12.15,True
+Frobenius beta_fixo P3_axial linear: dados 12.15,True
+Frobenius beta_fixo P3_axial FEM: dados 12.15,True
+Frobenius residuo_igual P3_axial linear: dados 12.15,True
+Frobenius residuo_igual P3_axial FEM: dados 12.15,True
+Frobenius: reproduz campos da Etapa 12.15,True
+Frobenius beta_fixo: predicao J original,True
+Frobenius residuo_igual: predicao J original,True
+Frobenius_volume: diagonal positiva e simetria K,True
+Frobenius_volume: WZ=B.T,True
+Frobenius_volume: simetria Gram dual,True
+Frobenius_volume: Gram positivo no subespaco estrutural,True
+Frobenius_volume: residuos equivalentes,True
+Frobenius_volume: trade-off residuo cresce e norma penalizada diminui,True
+Frobenius_volume beta_fixo: equacoes normais,True
+Frobenius_volume beta_fixo: residuo predito versus direto,True
+Frobenius_volume beta_fixo: erro F-vol reduzido versus direto,True
+Frobenius_volume beta_fixo: metricas finitas,True
+Frobenius_volume residuo_igual: equacoes normais,True
+Frobenius_volume residuo_igual: residuo predito versus direto,True
+Frobenius_volume residuo_igual: erro F-vol reduzido versus direto,True
+Frobenius_volume residuo_igual: metricas finitas,True
+Frobenius_volume: mesma referencia da Etapa 12.15,True
+Frobenius_volume beta_fixo P1_central linear: dados 12.15,True
+Frobenius_volume beta_fixo P1_central FEM: dados 12.15,True
+Frobenius_volume residuo_igual P1_central linear: dados 12.15,True
+Frobenius_volume residuo_igual P1_central FEM: dados 12.15,True
+Frobenius_volume beta_fixo P2_periferica linear: dados 12.15,True
+Frobenius_volume beta_fixo P2_periferica FEM: dados 12.15,True
+Frobenius_volume residuo_igual P2_periferica linear: dados 12.15,True
+Frobenius_volume residuo_igual P2_periferica FEM: dados 12.15,True
+Frobenius_volume beta_fixo P3_axial linear: dados 12.15,True
+Frobenius_volume beta_fixo P3_axial FEM: dados 12.15,True
+Frobenius_volume residuo_igual P3_axial linear: dados 12.15,True
+Frobenius_volume residuo_igual P3_axial FEM: dados 12.15,True
+Frobenius_volume: reproduz campos da Etapa 12.15,True
+Frobenius_volume beta_fixo: predicao J original,True
+Frobenius_volume residuo_igual: predicao J original,True
+Sensibilidade: diagonal positiva e simetria K,True
+Sensibilidade: WZ=B.T,True
+Sensibilidade: simetria Gram dual,True
+Sensibilidade: Gram positivo no subespaco estrutural,True
+Sensibilidade: residuos equivalentes,True
+Sensibilidade: trade-off residuo cresce e norma penalizada diminui,True
+Sensibilidade beta_fixo: equacoes normais,True
+Sensibilidade beta_fixo: residuo predito versus direto,True
+Sensibilidade beta_fixo: erro F-vol reduzido versus direto,True
+Sensibilidade beta_fixo: metricas finitas,True
+Sensibilidade residuo_igual: equacoes normais,True
+Sensibilidade residuo_igual: residuo predito versus direto,True
+Sensibilidade residuo_igual: erro F-vol reduzido versus direto,True
+Sensibilidade residuo_igual: metricas finitas,True
+Sensibilidade beta_fixo: predicao J original,True
+Sensibilidade residuo_igual: predicao J original,True
+Espacial: diagonal positiva e simetria K,True
+Espacial: WZ=B.T,True
+Espacial: simetria Gram dual,True
+Espacial: Gram positivo no subespaco estrutural,True
+Espacial: residuos equivalentes,True
+Espacial: trade-off residuo cresce e norma penalizada diminui,True
+Espacial beta_fixo: equacoes normais,True
+Espacial beta_fixo: residuo predito versus direto,True
+Espacial beta_fixo: erro F-vol reduzido versus direto,True
+Espacial beta_fixo: metricas finitas,True
+Espacial residuo_igual: equacoes normais,True
+Espacial residuo_igual: residuo predito versus direto,True
+Espacial residuo_igual: erro F-vol reduzido versus direto,True
+Espacial residuo_igual: metricas finitas,True
+Espacial beta_fixo: predicao J original,True
+Espacial residuo_igual: predicao J original,True
+Combinada: diagonal positiva e simetria K,True
+Combinada: WZ=B.T,True
+Combinada: simetria Gram dual,True
+Combinada: Gram positivo no subespaco estrutural,True
+Combinada: residuos equivalentes,True
+Combinada: trade-off residuo cresce e norma penalizada diminui,True
+Combinada beta_fixo: equacoes normais,True
+Combinada beta_fixo: residuo predito versus direto,True
+Combinada beta_fixo: erro F-vol reduzido versus direto,True
+Combinada beta_fixo: metricas finitas,True
+Combinada residuo_igual: equacoes normais,True
+Combinada residuo_igual: residuo predito versus direto,True
+Combinada residuo_igual: erro F-vol reduzido versus direto,True
+Combinada residuo_igual: metricas finitas,True
+Combinada beta_fixo: predicao J original,True
+Combinada residuo_igual: predicao J original,True
+P1_central XY: corte P0,True
+P1_central XZ: corte P0,True
+P1_central YZ: corte P0,True
+P2_periferica XY: corte P0,True
+P2_periferica XZ: corte P0,True
+P2_periferica YZ: corte P0,True
+P3_axial XY: corte P0,True
+P3_axial XZ: corte P0,True
+P3_axial YZ: corte P0,True

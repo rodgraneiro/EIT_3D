@@ -1,0 +1,32 @@
+teste,aprovado
+"192 medidas, 16 vetores adjuntos",True
+medidas iguais a diferencas diretas dos eletrodos,True
+residuos diretos,True
+residuos adjuntos,True
+reciprocidade direta-adjunta,True
+GND nulo nos diretos e adjuntos,True
+soma dos adjuntos circulares nula,True
+uma fatoracao para os 32 problemas,True
+dimensao J,True
+J finita e normas nao nulas,True
+Sxx: matriz elementar,True
+Sxx: diferenciacao direta,True
+Sxy: matriz elementar,True
+Sxy: diferenciacao direta,True
+Sxz: matriz elementar,True
+Sxz: diferenciacao direta,True
+Syy: matriz elementar,True
+Syy: diferenciacao direta,True
+Syz: matriz elementar,True
+Syz: diferenciacao direta,True
+Szz: matriz elementar,True
+Szz: diferenciacao direta,True
+FD Sxx,True
+FD Sxy,True
+FD Sxz,True
+FD Syy,True
+FD Syz,True
+FD Szz,True
+FD Interior_6comp,True
+FD Distribuida_h,True
+FD Distribuida_h2,True

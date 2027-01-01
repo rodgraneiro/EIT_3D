@@ -1,0 +1,6 @@
+fase,parametro,valor,configuracao,calculo_reutilizado,selecionada_na_fase
+referencia,-,nan,Original,False,False
+referencia,-,nan,p1_piso0.05_lambda1,False,False
+p,p,0.0,p0_piso0.05_lambda0,False,False
+p,p,0.25,p0.25_piso0.05_lambda0,False,False
+p,p,0.5,p0.5_piso0.05_lambda0,False,False

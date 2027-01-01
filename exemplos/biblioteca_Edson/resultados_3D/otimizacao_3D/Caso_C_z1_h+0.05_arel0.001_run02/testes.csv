@@ -1,0 +1,384 @@
+teste,aprovado
+p=0 independente do piso,True
+"peso normalizado, ordenado e piso",True
+selecao exclui configuracao nao SPD,True
+pareto exclui dominada e nao SPD,True
+pareto preserva compromisso,True
+objetivo da selecao RMS relativo de tres inclusoes,True
+unitario_condicionado espectral: equacoes normais,True
+unitario_condicionado falha_forcada: Gram recomposto simetrico,True
+unitario_condicionado falha_forcada: equacoes normais,True
+Cholesky recupera solucao apos falha espectral forcada,True
+solucao recuperada preserva residuo e espectro,True
+Jacobiana previamente validada por FD,True
+Etapas 12.11 e 12.13 com testes aprovados,True
+"dimensoes, unidades e ordem da Jacobiana",True
+malha e topologia validas,True
+volumes e centroides coerentes,True
+"Caso C, contato e referencia SPD",True
+"protocolo Skip-3, 1 mA, 192 medidas na ordem original",True
+espectro original sem reparametrizacao,True
+posto 98 e valores singulares ordenados,True
+ortonormalidade de U e identidade espectral de R,True
+subespaco estrutural e ordem de medidas,True
+norma de J registrada coincide com espectro,True
+centroides e componentes das inclusoes,True
+P1_central: mesma referencia e ordem de medidas,True
+P1_central: inclusao P0 e direcao validas,True
+P1_central: dados FEM e linearizados coerentes,True
+P2_periferica: mesma referencia e ordem de medidas,True
+P2_periferica: inclusao P0 e direcao validas,True
+P2_periferica: dados FEM e linearizados coerentes,True
+P3_axial: mesma referencia e ordem de medidas,True
+P3_axial: inclusao P0 e direcao validas,True
+P3_axial: dados FEM e linearizados coerentes,True
+faces manifold (1 ou 2 proprietarios),True
+geometria das faces internas,True
+"L simetrica, PSD e constante no nucleo",True
+contagem e conectividade das faces,True
+normas de todas as linhas e colunas de J,True
+J no subespaco estrutural,True
+Jx verdadeiro reproduz dados lineares,True
+dados lineares e FEM no subespaco estrutural,True
+"12.16: mesma malha, protocolo e parametros",True
+Original: diagonal positiva e simetria K,True
+Original: WZ=B.T,True
+Original: simetria Gram dual,True
+Original: Gram positivo no subespaco estrutural,True
+Original: residuos equivalentes,True
+Original: trade-off residuo cresce e norma penalizada diminui,True
+Original beta_fixo: equacoes normais,True
+Original beta_fixo: residuo predito versus direto,True
+Original beta_fixo: erro F-vol reduzido versus direto,True
+Original beta_fixo: metricas finitas,True
+Original residuo_igual: equacoes normais,True
+Original residuo_igual: residuo predito versus direto,True
+Original residuo_igual: residuo direto versus alvo,True
+Original residuo_igual: erro F-vol reduzido versus direto,True
+Original residuo_igual: metricas finitas,True
+Original beta_fixo: predicao por J original,True
+Original residuo_igual: predicao por J original,True
+alvo reproduz 12.16,True
+Original P1_central: verdade/metadata da 12.16,True
+Original P1_central beta_fixo linear: dados/beta da 12.16,True
+Original P1_central beta_fixo FEM: dados/beta da 12.16,True
+Original P1_central residuo_igual linear: dados/beta da 12.16,True
+Original P1_central residuo_igual FEM: dados/beta da 12.16,True
+Original P2_periferica: verdade/metadata da 12.16,True
+Original P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Original P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Original P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Original P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Original P3_axial: verdade/metadata da 12.16,True
+Original P3_axial beta_fixo linear: dados/beta da 12.16,True
+Original P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Original P3_axial residuo_igual linear: dados/beta da 12.16,True
+Original P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Original: espectro da 12.16,True
+Original: campos da 12.16,True
+Original: metricas agregadas finitas,True
+p1_piso0.05_lambda1: pesos positivos normalizados,True
+p1_piso0.05_lambda1: diagonal positiva e simetria K,True
+p1_piso0.05_lambda1: WZ=B.T,True
+p1_piso0.05_lambda1: simetria Gram dual,True
+p1_piso0.05_lambda1: Gram positivo no subespaco estrutural,True
+p1_piso0.05_lambda1: residuos equivalentes,True
+p1_piso0.05_lambda1: trade-off residuo cresce e norma penalizada diminui,True
+p1_piso0.05_lambda1 beta_fixo: equacoes normais,True
+p1_piso0.05_lambda1 beta_fixo: residuo predito versus direto,True
+p1_piso0.05_lambda1 beta_fixo: erro F-vol reduzido versus direto,True
+p1_piso0.05_lambda1 beta_fixo: metricas finitas,True
+p1_piso0.05_lambda1 residuo_igual: equacoes normais,True
+p1_piso0.05_lambda1 residuo_igual: residuo predito versus direto,True
+p1_piso0.05_lambda1 residuo_igual: residuo direto versus alvo,True
+p1_piso0.05_lambda1 residuo_igual: erro F-vol reduzido versus direto,True
+p1_piso0.05_lambda1 residuo_igual: metricas finitas,True
+p1_piso0.05_lambda1 beta_fixo: predicao por J original,True
+p1_piso0.05_lambda1 residuo_igual: predicao por J original,True
+Combinada P1_central: verdade/metadata da 12.16,True
+Combinada P1_central beta_fixo linear: dados/beta da 12.16,True
+Combinada P1_central beta_fixo FEM: dados/beta da 12.16,True
+Combinada P1_central residuo_igual linear: dados/beta da 12.16,True
+Combinada P1_central residuo_igual FEM: dados/beta da 12.16,True
+Combinada P2_periferica: verdade/metadata da 12.16,True
+Combinada P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Combinada P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Combinada P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Combinada P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Combinada P3_axial: verdade/metadata da 12.16,True
+Combinada P3_axial beta_fixo linear: dados/beta da 12.16,True
+Combinada P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Combinada P3_axial residuo_igual linear: dados/beta da 12.16,True
+Combinada P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Combinada: espectro da 12.16,True
+Combinada: campos da 12.16,True
+p1_piso0.05_lambda1: metricas agregadas finitas,True
+p0_piso0.05_lambda0: pesos positivos normalizados,True
+p0_piso0.05_lambda0: diagonal positiva e simetria K,True
+p0_piso0.05_lambda0: WZ=B.T,True
+p0_piso0.05_lambda0: simetria Gram dual,True
+p0_piso0.05_lambda0: Gram positivo no subespaco estrutural,True
+p0_piso0.05_lambda0: residuos equivalentes,True
+p0_piso0.05_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p0_piso0.05_lambda0 beta_fixo: equacoes normais,True
+p0_piso0.05_lambda0 beta_fixo: residuo predito versus direto,True
+p0_piso0.05_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p0_piso0.05_lambda0 beta_fixo: metricas finitas,True
+p0_piso0.05_lambda0 residuo_igual: equacoes normais,True
+p0_piso0.05_lambda0 residuo_igual: residuo predito versus direto,True
+p0_piso0.05_lambda0 residuo_igual: residuo direto versus alvo,True
+p0_piso0.05_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p0_piso0.05_lambda0 residuo_igual: metricas finitas,True
+p0_piso0.05_lambda0 beta_fixo: predicao por J original,True
+p0_piso0.05_lambda0 residuo_igual: predicao por J original,True
+p0_piso0.05_lambda0: metricas agregadas finitas,True
+p0.25_piso0.05_lambda0: pesos positivos normalizados,True
+p0.25_piso0.05_lambda0: diagonal positiva e simetria K,True
+p0.25_piso0.05_lambda0: WZ=B.T,True
+p0.25_piso0.05_lambda0: simetria Gram dual,True
+p0.25_piso0.05_lambda0: Gram positivo no subespaco estrutural,True
+p0.25_piso0.05_lambda0: residuos equivalentes,True
+p0.25_piso0.05_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p0.25_piso0.05_lambda0 beta_fixo: equacoes normais,True
+p0.25_piso0.05_lambda0 beta_fixo: residuo predito versus direto,True
+p0.25_piso0.05_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p0.25_piso0.05_lambda0 beta_fixo: metricas finitas,True
+p0.25_piso0.05_lambda0 residuo_igual: equacoes normais,True
+p0.25_piso0.05_lambda0 residuo_igual: residuo predito versus direto,True
+p0.25_piso0.05_lambda0 residuo_igual: residuo direto versus alvo,True
+p0.25_piso0.05_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p0.25_piso0.05_lambda0 residuo_igual: metricas finitas,True
+p0.25_piso0.05_lambda0 beta_fixo: predicao por J original,True
+p0.25_piso0.05_lambda0 residuo_igual: predicao por J original,True
+p0.25_piso0.05_lambda0: metricas agregadas finitas,True
+p0.5_piso0.05_lambda0: pesos positivos normalizados,True
+p0.5_piso0.05_lambda0: diagonal positiva e simetria K,True
+p0.5_piso0.05_lambda0: WZ=B.T,True
+p0.5_piso0.05_lambda0: simetria Gram dual,True
+p0.5_piso0.05_lambda0: Gram positivo no subespaco estrutural,True
+p0.5_piso0.05_lambda0: residuos equivalentes,True
+p0.5_piso0.05_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p0.5_piso0.05_lambda0 beta_fixo: equacoes normais,True
+p0.5_piso0.05_lambda0 beta_fixo: residuo predito versus direto,True
+p0.5_piso0.05_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p0.5_piso0.05_lambda0 beta_fixo: metricas finitas,True
+p0.5_piso0.05_lambda0 residuo_igual: equacoes normais,True
+p0.5_piso0.05_lambda0 residuo_igual: residuo predito versus direto,True
+p0.5_piso0.05_lambda0 residuo_igual: residuo direto versus alvo,True
+p0.5_piso0.05_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p0.5_piso0.05_lambda0 residuo_igual: metricas finitas,True
+p0.5_piso0.05_lambda0 beta_fixo: predicao por J original,True
+p0.5_piso0.05_lambda0 residuo_igual: predicao por J original,True
+p0.5_piso0.05_lambda0: metricas agregadas finitas,True
+p1_piso0.05_lambda0: pesos positivos normalizados,True
+p1_piso0.05_lambda0: diagonal positiva e simetria K,True
+p1_piso0.05_lambda0: WZ=B.T,True
+p1_piso0.05_lambda0: simetria Gram dual,True
+p1_piso0.05_lambda0: Gram positivo no subespaco estrutural,True
+p1_piso0.05_lambda0: residuos equivalentes,True
+p1_piso0.05_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p1_piso0.05_lambda0 beta_fixo: equacoes normais,True
+p1_piso0.05_lambda0 beta_fixo: residuo predito versus direto,True
+p1_piso0.05_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p1_piso0.05_lambda0 beta_fixo: metricas finitas,True
+p1_piso0.05_lambda0 residuo_igual: equacoes normais,True
+p1_piso0.05_lambda0 residuo_igual: residuo predito versus direto,True
+p1_piso0.05_lambda0 residuo_igual: residuo direto versus alvo,True
+p1_piso0.05_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p1_piso0.05_lambda0 residuo_igual: metricas finitas,True
+p1_piso0.05_lambda0 beta_fixo: predicao por J original,True
+p1_piso0.05_lambda0 residuo_igual: predicao por J original,True
+Sensibilidade P1_central: verdade/metadata da 12.16,True
+Sensibilidade P1_central beta_fixo linear: dados/beta da 12.16,True
+Sensibilidade P1_central beta_fixo FEM: dados/beta da 12.16,True
+Sensibilidade P1_central residuo_igual linear: dados/beta da 12.16,True
+Sensibilidade P1_central residuo_igual FEM: dados/beta da 12.16,True
+Sensibilidade P2_periferica: verdade/metadata da 12.16,True
+Sensibilidade P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Sensibilidade P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Sensibilidade P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Sensibilidade P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Sensibilidade P3_axial: verdade/metadata da 12.16,True
+Sensibilidade P3_axial beta_fixo linear: dados/beta da 12.16,True
+Sensibilidade P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Sensibilidade P3_axial residuo_igual linear: dados/beta da 12.16,True
+Sensibilidade P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Sensibilidade: espectro da 12.16,True
+Sensibilidade: campos da 12.16,True
+p1_piso0.05_lambda0: metricas agregadas finitas,True
+p1.5_piso0.05_lambda0: pesos positivos normalizados,True
+p1.5_piso0.05_lambda0: diagonal positiva e simetria K,True
+p1.5_piso0.05_lambda0: WZ=B.T,True
+p1.5_piso0.05_lambda0: simetria Gram dual,True
+p1.5_piso0.05_lambda0: Gram positivo no subespaco estrutural,True
+p1.5_piso0.05_lambda0: residuos equivalentes,True
+p1.5_piso0.05_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.05_lambda0 beta_fixo: equacoes normais,True
+p1.5_piso0.05_lambda0 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.05_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.05_lambda0 beta_fixo: metricas finitas,True
+p1.5_piso0.05_lambda0 residuo_igual: equacoes normais,True
+p1.5_piso0.05_lambda0 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.05_lambda0 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.05_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.05_lambda0 residuo_igual: metricas finitas,True
+p1.5_piso0.05_lambda0 beta_fixo: predicao por J original,True
+p1.5_piso0.05_lambda0 residuo_igual: predicao por J original,True
+p1.5_piso0.05_lambda0: metricas agregadas finitas,True
+p2_piso0.05_lambda0: pesos positivos normalizados,True
+p2_piso0.05_lambda0: diagonal positiva e simetria K,True
+p2_piso0.05_lambda0: WZ=B.T,True
+p2_piso0.05_lambda0: simetria Gram dual,True
+p2_piso0.05_lambda0: Gram positivo no subespaco estrutural,True
+p2_piso0.05_lambda0: residuos equivalentes,True
+p2_piso0.05_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p2_piso0.05_lambda0 beta_fixo: equacoes normais,True
+p2_piso0.05_lambda0 beta_fixo: residuo predito versus direto,True
+p2_piso0.05_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p2_piso0.05_lambda0 beta_fixo: metricas finitas,True
+p2_piso0.05_lambda0 residuo_igual: equacoes normais,True
+p2_piso0.05_lambda0 residuo_igual: residuo predito versus direto,True
+p2_piso0.05_lambda0 residuo_igual: residuo direto versus alvo,True
+p2_piso0.05_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p2_piso0.05_lambda0 residuo_igual: metricas finitas,True
+p2_piso0.05_lambda0 beta_fixo: predicao por J original,True
+p2_piso0.05_lambda0 residuo_igual: predicao por J original,True
+p2_piso0.05_lambda0: metricas agregadas finitas,True
+p1.5_piso0.01_lambda0: pesos positivos normalizados,True
+p1.5_piso0.01_lambda0: diagonal positiva e simetria K,True
+p1.5_piso0.01_lambda0: WZ=B.T,True
+p1.5_piso0.01_lambda0: simetria Gram dual,True
+p1.5_piso0.01_lambda0: Gram positivo no subespaco estrutural,True
+p1.5_piso0.01_lambda0: residuos equivalentes,True
+p1.5_piso0.01_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.01_lambda0 beta_fixo: equacoes normais,True
+p1.5_piso0.01_lambda0 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.01_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.01_lambda0 beta_fixo: metricas finitas,True
+p1.5_piso0.01_lambda0 residuo_igual: equacoes normais,True
+p1.5_piso0.01_lambda0 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.01_lambda0 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.01_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.01_lambda0 residuo_igual: metricas finitas,True
+p1.5_piso0.01_lambda0 beta_fixo: predicao por J original,True
+p1.5_piso0.01_lambda0 residuo_igual: predicao por J original,True
+p1.5_piso0.01_lambda0: metricas agregadas finitas,True
+p1.5_piso0.025_lambda0: pesos positivos normalizados,True
+p1.5_piso0.025_lambda0: diagonal positiva e simetria K,True
+p1.5_piso0.025_lambda0: WZ=B.T,True
+p1.5_piso0.025_lambda0: simetria Gram dual,True
+p1.5_piso0.025_lambda0: Gram positivo no subespaco estrutural,True
+p1.5_piso0.025_lambda0: residuos equivalentes,True
+p1.5_piso0.025_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.025_lambda0 beta_fixo: equacoes normais,True
+p1.5_piso0.025_lambda0 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.025_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.025_lambda0 beta_fixo: metricas finitas,True
+p1.5_piso0.025_lambda0 residuo_igual: equacoes normais,True
+p1.5_piso0.025_lambda0 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.025_lambda0 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.025_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.025_lambda0 residuo_igual: metricas finitas,True
+p1.5_piso0.025_lambda0 beta_fixo: predicao por J original,True
+p1.5_piso0.025_lambda0 residuo_igual: predicao por J original,True
+p1.5_piso0.025_lambda0: metricas agregadas finitas,True
+p1.5_piso0.1_lambda0: pesos positivos normalizados,True
+p1.5_piso0.1_lambda0: diagonal positiva e simetria K,True
+p1.5_piso0.1_lambda0: WZ=B.T,True
+p1.5_piso0.1_lambda0: simetria Gram dual,True
+p1.5_piso0.1_lambda0: Gram positivo no subespaco estrutural,True
+p1.5_piso0.1_lambda0: residuos equivalentes,True
+p1.5_piso0.1_lambda0: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.1_lambda0 beta_fixo: equacoes normais,True
+p1.5_piso0.1_lambda0 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.1_lambda0 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda0 beta_fixo: metricas finitas,True
+p1.5_piso0.1_lambda0 residuo_igual: equacoes normais,True
+p1.5_piso0.1_lambda0 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.1_lambda0 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.1_lambda0 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda0 residuo_igual: metricas finitas,True
+p1.5_piso0.1_lambda0 beta_fixo: predicao por J original,True
+p1.5_piso0.1_lambda0 residuo_igual: predicao por J original,True
+p1.5_piso0.1_lambda0: metricas agregadas finitas,True
+p1.5_piso0.1_lambda0.01: pesos positivos normalizados,True
+p1.5_piso0.1_lambda0.01: diagonal positiva e simetria K,True
+p1.5_piso0.1_lambda0.01: WZ=B.T,True
+p1.5_piso0.1_lambda0.01: simetria Gram dual,True
+p1.5_piso0.1_lambda0.01: Gram positivo no subespaco estrutural,True
+p1.5_piso0.1_lambda0.01: residuos equivalentes,True
+p1.5_piso0.1_lambda0.01: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.1_lambda0.01 beta_fixo: equacoes normais,True
+p1.5_piso0.1_lambda0.01 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.1_lambda0.01 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda0.01 beta_fixo: metricas finitas,True
+p1.5_piso0.1_lambda0.01 residuo_igual: equacoes normais,True
+p1.5_piso0.1_lambda0.01 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.1_lambda0.01 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.1_lambda0.01 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda0.01 residuo_igual: metricas finitas,True
+p1.5_piso0.1_lambda0.01 beta_fixo: predicao por J original,True
+p1.5_piso0.1_lambda0.01 residuo_igual: predicao por J original,True
+p1.5_piso0.1_lambda0.01: metricas agregadas finitas,True
+p1.5_piso0.1_lambda0.1: pesos positivos normalizados,True
+p1.5_piso0.1_lambda0.1: diagonal positiva e simetria K,True
+p1.5_piso0.1_lambda0.1: WZ=B.T,True
+p1.5_piso0.1_lambda0.1: simetria Gram dual,True
+p1.5_piso0.1_lambda0.1: Gram positivo no subespaco estrutural,True
+p1.5_piso0.1_lambda0.1: residuos equivalentes,True
+p1.5_piso0.1_lambda0.1: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.1_lambda0.1 beta_fixo: equacoes normais,True
+p1.5_piso0.1_lambda0.1 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.1_lambda0.1 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda0.1 beta_fixo: metricas finitas,True
+p1.5_piso0.1_lambda0.1 residuo_igual: equacoes normais,True
+p1.5_piso0.1_lambda0.1 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.1_lambda0.1 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.1_lambda0.1 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda0.1 residuo_igual: metricas finitas,True
+p1.5_piso0.1_lambda0.1 beta_fixo: predicao por J original,True
+p1.5_piso0.1_lambda0.1 residuo_igual: predicao por J original,True
+p1.5_piso0.1_lambda0.1: metricas agregadas finitas,True
+p1.5_piso0.1_lambda1: pesos positivos normalizados,True
+p1.5_piso0.1_lambda1: diagonal positiva e simetria K,True
+p1.5_piso0.1_lambda1: WZ=B.T,True
+p1.5_piso0.1_lambda1: simetria Gram dual,True
+p1.5_piso0.1_lambda1: Gram positivo no subespaco estrutural,True
+p1.5_piso0.1_lambda1: residuos equivalentes,True
+p1.5_piso0.1_lambda1: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.1_lambda1 beta_fixo: equacoes normais,True
+p1.5_piso0.1_lambda1 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.1_lambda1 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda1 beta_fixo: metricas finitas,True
+p1.5_piso0.1_lambda1 residuo_igual: equacoes normais,True
+p1.5_piso0.1_lambda1 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.1_lambda1 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.1_lambda1 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda1 residuo_igual: metricas finitas,True
+p1.5_piso0.1_lambda1 beta_fixo: predicao por J original,True
+p1.5_piso0.1_lambda1 residuo_igual: predicao por J original,True
+p1.5_piso0.1_lambda1: metricas agregadas finitas,True
+p1.5_piso0.1_lambda10: pesos positivos normalizados,True
+p1.5_piso0.1_lambda10: diagonal positiva e simetria K,True
+p1.5_piso0.1_lambda10: WZ=B.T,True
+p1.5_piso0.1_lambda10: simetria Gram dual,True
+p1.5_piso0.1_lambda10: Gram positivo no subespaco estrutural,True
+p1.5_piso0.1_lambda10: residuos equivalentes,True
+p1.5_piso0.1_lambda10: trade-off residuo cresce e norma penalizada diminui,True
+p1.5_piso0.1_lambda10 beta_fixo: equacoes normais,True
+p1.5_piso0.1_lambda10 beta_fixo: residuo predito versus direto,True
+p1.5_piso0.1_lambda10 beta_fixo: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda10 beta_fixo: metricas finitas,True
+p1.5_piso0.1_lambda10 residuo_igual: equacoes normais,True
+p1.5_piso0.1_lambda10 residuo_igual: residuo predito versus direto,True
+p1.5_piso0.1_lambda10 residuo_igual: residuo direto versus alvo,True
+p1.5_piso0.1_lambda10 residuo_igual: erro F-vol reduzido versus direto,True
+p1.5_piso0.1_lambda10 residuo_igual: metricas finitas,True
+p1.5_piso0.1_lambda10 beta_fixo: predicao por J original,True
+p1.5_piso0.1_lambda10 residuo_igual: predicao por J original,True
+p1.5_piso0.1_lambda10: metricas agregadas finitas,True
+selecao final coincide com melhor candidato armazenado,True
+todas as configuracoes preservam posto,True
+nenhuma configuracao duplicada na lista de resultados,True
+configuracao final SPD nos seis casos de residuo igual,True
+geracao das figuras e ranking,True

@@ -35,7 +35,7 @@ Z_CONTATO = 1.0         # ohm.m^2 (valor adotado no teste)
 TOL = 1.0e-10
 
 # A: isotropico; B: anisotropico diagonal; C: anisotropico completo.
-CASO = "A"
+CASO = "C"
 
 # Ordem: Sxx, Sxy, Sxz, Syy, Syz, Szz (S/m).
 CASOS = {
@@ -49,7 +49,7 @@ VALIDAR_SOLUCAO = True
 
 PADRAO_VISUALIZACAO = 1    # Numeracao iniciando em 1.
 MOSTRAR_GRAFICOS = True
-MOSTRAR_3D = True         # True requer PyVista e suporte grafico.
+MOSTRAR_3D = False         # True requer PyVista e suporte grafico.
 
 
 # ================================================================

@@ -1,0 +1,16 @@
+teste,aprovado
+volume reutilizado,True
+K_contato proporcional a 1/z,True
+mesmas correntes,True
+corrente conservada,True
+GND nulo,True
+potenciais finitos,True
+residuo do sistema fixado,True
+residuo do sistema original,True
+reciprocidade,True
+lei de contato integrada,True
+potencias finitas e positivas,True
+balanco de potencia,True
+limite inferior potencia de contato,True
+uma unica fatoracao,True
+potencia total nao cresce ao reduzir z,True
