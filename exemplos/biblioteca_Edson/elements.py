@@ -181,6 +181,7 @@ class LinearLineHua(MyElement):
     def __init__(self):
         super().__init__()
         self.FlagIsElectrode = True
+        self.ZContact = 1.0
         #self.Sigma = 1.0
         #self.Rho = 1.0
         
@@ -192,7 +193,7 @@ class LinearLineHua(MyElement):
         #- t = espessura
         #- a, b = dimensões geométricas do elemento
 
-
+    '''
     def CalcKgeo(self):
 
         zc = 1.0
@@ -223,6 +224,56 @@ class LinearLineHua(MyElement):
         #print('KGeo_Hua', self.KGeo)
         self.KGeo = ((self.Altura2D * lenth_a) / (6.0 * zc)) * mHua
         #print('KGeo_Hua', self.KGeo)
+    '''
+    def CalcKgeo(self):
+
+        h = float(self.Altura2D)
+        zc = float(self.ZContact)
+    
+        # Validação da altura e da impedância de contato
+        if not np.isfinite(h) or h <= 0:
+            raise ValueError("Altura2D deve ser finita e positiva.")
+        if not np.isfinite(zc) or zc <= 0:
+            raise ValueError("ZContact deve ser finita e positiva.")
+    
+        # Validação da topologia
+        topo = np.asarray(self.Topology)
+    
+        if (topo.shape != (3,) or not np.issubdtype(topo.dtype, np.integer)):
+            raise ValueError("Hua: esperado dois nos fisicos e um virtual.")
+    
+        # Validação das coordenadas
+        coords = np.asarray(self.Coordinates, dtype=float)
+    
+        if coords.ndim != 2 or coords.shape[1] < 2:
+            raise ValueError("Hua: coordenadas invalidas.")
+    
+        if (np.any(topo[:2] < 0) or np.any(topo[:2] >= len(coords))
+            or topo[0] == topo[1] or topo[2] < len(coords)):
+            raise ValueError("Hua: indices de nos invalidos.")
+        if (self.mymesh is not None and topo[2] >= self.mymesh.NumberOfNodes):
+            raise ValueError("Hua: indice virtual fora da malha.")
+    
+        # Coordenadas dos dois nós físicos
+        xy = coords[topo[:2], :2]
+    
+        if not np.all(np.isfinite(xy)):
+            raise ValueError("Hua: coordenadas nao finitas.")
+    
+        # Comprimento do elemento de linha
+        L = np.linalg.norm(xy[1] - xy[0])
+    
+        if not np.isfinite(L) or L <= 0:
+            raise ValueError("Hua: comprimento invalido.")
+    
+        # Matriz elementar de Hua
+        mHua = np.array([
+            [ 2.,  1., -3.],
+            [ 1.,  2., -3.],
+            [-3., -3.,  6.]
+        ])
+    
+        self.KGeo = (h * L / (6.0 * zc)) * mHua    
         
     def CalcCentroid(self):
         if self.Topology is None:
@@ -316,13 +367,40 @@ class LinearTriangleAnisotropic(MyElement):
         x = [self.Coordinates[noh_l][0], self.Coordinates[noh_m][0], self.Coordinates[noh_n][0]]
         y = [self.Coordinates[noh_l][1], self.Coordinates[noh_m][1], self.Coordinates[noh_n][1]]
     
-        triangulo = np.array([
-            [1, x[0], y[0]],
-            [1, x[1], y[1]],
-            [1, x[2], y[2]]
-        ], dtype=np.float64)
+        #triangulo = np.array([
+        #    [1, x[0], y[0]],
+        #    [1, x[1], y[1]],
+        #    [1, x[2], y[2]]
+        #], dtype=np.float64)
     
-        area_triangulo = abs(np.linalg.det(triangulo) / 2.0)
+        #area_triangulo = abs(np.linalg.det(triangulo) / 2.0)
+        
+        # ============================================================
+        # Validação geométrica e da altura
+        # ============================================================
+        
+        if not np.isfinite(self.Altura2D) or self.Altura2D <= 0:
+            raise ValueError("Altura2D deve ser finita e positiva.")
+        
+        xy = np.column_stack((x, y))
+        
+        if not np.all(np.isfinite(xy)):
+            raise ValueError("Coordenadas triangulares nao finitas.")
+        
+        v_m = xy[1] - xy[0]
+        v_n = xy[2] - xy[0]
+        
+        # Dobro da área orientada
+        D_e = v_m[0]*v_n[1] - v_m[1]*v_n[0]
+        
+        # Escala geométrica do elemento
+        escala2 = max(np.dot(v_m, v_m), np.dot(v_n, v_n), np.dot(v_n - v_m, v_n - v_m))
+        tol = 64.0 * np.finfo(float).eps # adotado como margem numérica conservadora 
+                                         # para esse teste, não como critério universal de qualidade da malha.
+        if (not np.isfinite(D_e) or not np.isfinite(escala2) or escala2 <= 0.0 or abs(D_e) <= tol * escala2): 
+            raise ValueError("Elemento triangular degenerado ou quase degenerado.")
+        
+        area_triangulo = 0.5 * abs(D_e)
     
         B_l = y[1] - y[2]
         B_m = y[2] - y[0]
