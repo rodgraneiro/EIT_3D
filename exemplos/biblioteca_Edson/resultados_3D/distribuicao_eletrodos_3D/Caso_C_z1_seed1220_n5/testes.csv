@@ -1,0 +1,400 @@
+teste,aprovado
+Jacobiana previamente validada por FD,True
+Etapas 12.11 e 12.13 com testes aprovados,True
+"dimensoes, unidades e ordem da Jacobiana",True
+malha e topologia validas,True
+volumes e centroides coerentes,True
+"Caso C, contato e referencia SPD",True
+"protocolo Skip-3, 1 mA, 192 medidas na ordem original",True
+espectro original sem reparametrizacao,True
+posto 98 e valores singulares ordenados,True
+ortonormalidade de U e identidade espectral de R,True
+subespaco estrutural e ordem de medidas,True
+norma de J registrada coincide com espectro,True
+centroides e componentes das inclusoes,True
+P1_central: mesma referencia e ordem de medidas,True
+P1_central: inclusao P0 e direcao validas,True
+P1_central: dados FEM e linearizados coerentes,True
+P2_periferica: mesma referencia e ordem de medidas,True
+P2_periferica: inclusao P0 e direcao validas,True
+P2_periferica: dados FEM e linearizados coerentes,True
+P3_axial: mesma referencia e ordem de medidas,True
+P3_axial: inclusao P0 e direcao validas,True
+P3_axial: dados FEM e linearizados coerentes,True
+MSH: ordem de nos e tetraedros identica a J,True
+MSH: 16 grupos de eletrodos e GND,True
+MSH: triangulos dos eletrodos no contorno,True
+contorno manifold,True
+faces laterais do cilindro identificadas,True
+areas originais positivas e proximas entre si,True
+"12.19 aprovada, mesma malha, caso e ordem das medidas",True
+geometria nominal do cilindro,True
+V1_interna: esfera interna e suporte independente dos 3 casos de treino,True
+V2_periferica: esfera interna e suporte independente dos 3 casos de treino,True
+V3_inferior: esfera interna e suporte independente dos 3 casos de treino,True
+V4_superior: esfera interna e suporte independente dos 3 casos de treino,True
+V1_maior: esfera interna e suporte independente dos 3 casos de treino,True
+comparacao de volume com centro fixo,True
+"casos definidos antes dos dados, sem duplicidade",True
+"casos principais da 12.19, contrastes e regioes fixos",True
+V1_interna_Sxx_h+0.05: caso identico ao da 12.19,True
+V1_interna_Sxy_h+0.05: caso identico ao da 12.19,True
+V1_interna_Sxz_h+0.05: caso identico ao da 12.19,True
+V1_interna_Syy_h+0.05: caso identico ao da 12.19,True
+V1_interna_Syz_h+0.05: caso identico ao da 12.19,True
+V1_interna_Szz_h+0.05: caso identico ao da 12.19,True
+V1_interna_R1_h+0.05: caso identico ao da 12.19,True
+V1_interna_R2_h+0.05: caso identico ao da 12.19,True
+V1_interna_Iso_h+0.05: caso identico ao da 12.19,True
+V2_periferica_Sxx_h+0.05: caso identico ao da 12.19,True
+V2_periferica_Sxy_h+0.05: caso identico ao da 12.19,True
+V2_periferica_Sxz_h+0.05: caso identico ao da 12.19,True
+V2_periferica_Syy_h+0.05: caso identico ao da 12.19,True
+V2_periferica_Syz_h+0.05: caso identico ao da 12.19,True
+V2_periferica_Szz_h+0.05: caso identico ao da 12.19,True
+V2_periferica_R1_h+0.05: caso identico ao da 12.19,True
+V2_periferica_R2_h+0.05: caso identico ao da 12.19,True
+V2_periferica_Iso_h+0.05: caso identico ao da 12.19,True
+V3_inferior_Sxx_h+0.05: caso identico ao da 12.19,True
+V3_inferior_Sxy_h+0.05: caso identico ao da 12.19,True
+V3_inferior_Sxz_h+0.05: caso identico ao da 12.19,True
+V3_inferior_Syy_h+0.05: caso identico ao da 12.19,True
+V3_inferior_Syz_h+0.05: caso identico ao da 12.19,True
+V3_inferior_Szz_h+0.05: caso identico ao da 12.19,True
+V3_inferior_R1_h+0.05: caso identico ao da 12.19,True
+V3_inferior_R2_h+0.05: caso identico ao da 12.19,True
+V3_inferior_Iso_h+0.05: caso identico ao da 12.19,True
+V4_superior_Sxx_h+0.05: caso identico ao da 12.19,True
+V4_superior_Sxy_h+0.05: caso identico ao da 12.19,True
+V4_superior_Sxz_h+0.05: caso identico ao da 12.19,True
+V4_superior_Syy_h+0.05: caso identico ao da 12.19,True
+V4_superior_Syz_h+0.05: caso identico ao da 12.19,True
+V4_superior_Szz_h+0.05: caso identico ao da 12.19,True
+V4_superior_R1_h+0.05: caso identico ao da 12.19,True
+V4_superior_R2_h+0.05: caso identico ao da 12.19,True
+V4_superior_Iso_h+0.05: caso identico ao da 12.19,True
+gradientes P1 e volumes reproduzidos,True
+faces manifold (1 ou 2 proprietarios),True
+geometria das faces internas,True
+"L simetrica, PSD e constante no nucleo",True
+contagem e conectividade das faces,True
+P0_skip3: 192 medidas passivas e posto estrutural exato,True
+P1_cruzado: 192 medidas passivas e posto estrutural exato,True
+A_1anel: areas individuais iguais ao original,True
+A_1anel: areas nao excedem contorno (cunhas disjuntas por construcao),True
+"A_1anel: Hua simetrica, constante no nucleo e area virtual",True
+A_1anel: Hua original reproduzida pela integracao de subpoligonos,True
+A_1anel: sistema antes de GND simetrico e constante no nucleo,True
+A_1anel: FEM referencia e reciprocidade,True
+A_1anel: J transferencias finita,True
+A_1anel: Jacobiana transferencias FD central,True
+A_1anel V1_interna_Sxx_h+0.05: verdade SPD,True
+A_1anel V1_interna_Sxx_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_Sxy_h+0.05: verdade SPD,True
+A_1anel V1_interna_Sxy_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_Sxz_h+0.05: verdade SPD,True
+A_1anel V1_interna_Sxz_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_Syy_h+0.05: verdade SPD,True
+A_1anel V1_interna_Syy_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_Syz_h+0.05: verdade SPD,True
+A_1anel V1_interna_Syz_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_Szz_h+0.05: verdade SPD,True
+A_1anel V1_interna_Szz_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_R1_h+0.05: verdade SPD,True
+A_1anel V1_interna_R1_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_R2_h+0.05: verdade SPD,True
+A_1anel V1_interna_R2_h+0.05: FEM tangente e reciproco,True
+A_1anel V1_interna_Iso_h+0.05: verdade SPD,True
+A_1anel V1_interna_Iso_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_Sxx_h+0.05: verdade SPD,True
+A_1anel V2_periferica_Sxx_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_Sxy_h+0.05: verdade SPD,True
+A_1anel V2_periferica_Sxy_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_Sxz_h+0.05: verdade SPD,True
+A_1anel V2_periferica_Sxz_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_Syy_h+0.05: verdade SPD,True
+A_1anel V2_periferica_Syy_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_Syz_h+0.05: verdade SPD,True
+A_1anel V2_periferica_Syz_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_Szz_h+0.05: verdade SPD,True
+A_1anel V2_periferica_Szz_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_R1_h+0.05: verdade SPD,True
+A_1anel V2_periferica_R1_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_R2_h+0.05: verdade SPD,True
+A_1anel V2_periferica_R2_h+0.05: FEM tangente e reciproco,True
+A_1anel V2_periferica_Iso_h+0.05: verdade SPD,True
+A_1anel V2_periferica_Iso_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_Sxx_h+0.05: verdade SPD,True
+A_1anel V3_inferior_Sxx_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_Sxy_h+0.05: verdade SPD,True
+A_1anel V3_inferior_Sxy_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_Sxz_h+0.05: verdade SPD,True
+A_1anel V3_inferior_Sxz_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_Syy_h+0.05: verdade SPD,True
+A_1anel V3_inferior_Syy_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_Syz_h+0.05: verdade SPD,True
+A_1anel V3_inferior_Syz_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_Szz_h+0.05: verdade SPD,True
+A_1anel V3_inferior_Szz_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_R1_h+0.05: verdade SPD,True
+A_1anel V3_inferior_R1_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_R2_h+0.05: verdade SPD,True
+A_1anel V3_inferior_R2_h+0.05: FEM tangente e reciproco,True
+A_1anel V3_inferior_Iso_h+0.05: verdade SPD,True
+A_1anel V3_inferior_Iso_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_Sxx_h+0.05: verdade SPD,True
+A_1anel V4_superior_Sxx_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_Sxy_h+0.05: verdade SPD,True
+A_1anel V4_superior_Sxy_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_Sxz_h+0.05: verdade SPD,True
+A_1anel V4_superior_Sxz_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_Syy_h+0.05: verdade SPD,True
+A_1anel V4_superior_Syy_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_Syz_h+0.05: verdade SPD,True
+A_1anel V4_superior_Syz_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_Szz_h+0.05: verdade SPD,True
+A_1anel V4_superior_Szz_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_R1_h+0.05: verdade SPD,True
+A_1anel V4_superior_R1_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_R2_h+0.05: verdade SPD,True
+A_1anel V4_superior_R2_h+0.05: FEM tangente e reciproco,True
+A_1anel V4_superior_Iso_h+0.05: verdade SPD,True
+A_1anel V4_superior_Iso_h+0.05: FEM tangente e reciproco,True
+A/P0: ordem de medidas igual a 12.9,True
+A/P0: referencia e potenciais da 12.9 reproduzidos,True
+A/P0: todas as entradas da J reproduzidas,True
+A/P0: dados das novas inclusoes 12.19 reproduzidos,True
+A_1anel P0_skip3: QR-SVD conserva Frobenius,True
+A/P0: espectro original reproduz a 12.11,True
+A_1anel P0_skip3: projecao observavel F-volume e Jx,True
+A_1anel P0_skip3: FEM no subespaco estrutural,True
+A_1anel_P0_skip3 Original: penalizacao e Gram dual verificados,True
+A_1anel_P0_skip3 Original: equacoes duais e amostras primais,True
+A_1anel_P0_skip3 Original: metricas principais finitas e SPD registrada,True
+A_1anel_P0_skip3 Frob_esp_comum: penalizacao e Gram dual verificados,True
+A_1anel_P0_skip3 Frob_esp_comum: equacoes duais e amostras primais,True
+A_1anel_P0_skip3 Frob_esp_comum: metricas principais finitas e SPD registrada,True
+A_1anel_P0_skip3 Selecionada_1217: penalizacao e Gram dual verificados,True
+A_1anel_P0_skip3 Selecionada_1217: equacoes duais e amostras primais,True
+A_1anel_P0_skip3 Selecionada_1217: metricas principais finitas e SPD registrada,True
+A/P0: metricas e beta 12.19 reproduzidas (residuo igual),True
+A_1anel P1_cruzado: QR-SVD conserva Frobenius,True
+A_1anel P1_cruzado: projecao observavel F-volume e Jx,True
+A_1anel P1_cruzado: FEM no subespaco estrutural,True
+A_1anel_P1_cruzado Original: penalizacao e Gram dual verificados,True
+A_1anel_P1_cruzado Original: equacoes duais e amostras primais,True
+A_1anel_P1_cruzado Original: metricas principais finitas e SPD registrada,True
+A_1anel_P1_cruzado Frob_esp_comum: penalizacao e Gram dual verificados,True
+A_1anel_P1_cruzado Frob_esp_comum: equacoes duais e amostras primais,True
+A_1anel_P1_cruzado Frob_esp_comum: metricas principais finitas e SPD registrada,True
+A_1anel_P1_cruzado Selecionada_1217: penalizacao e Gram dual verificados,True
+A_1anel_P1_cruzado Selecionada_1217: equacoes duais e amostras primais,True
+A_1anel_P1_cruzado Selecionada_1217: metricas principais finitas e SPD registrada,True
+B_2aneis_alinhados: areas individuais iguais ao original,True
+B_2aneis_alinhados: areas nao excedem contorno (cunhas disjuntas por construcao),True
+"B_2aneis_alinhados: Hua simetrica, constante no nucleo e area virtual",True
+B_2aneis_alinhados: sistema antes de GND simetrico e constante no nucleo,True
+B_2aneis_alinhados: FEM referencia e reciprocidade,True
+B_2aneis_alinhados: J transferencias finita,True
+B_2aneis_alinhados: Jacobiana transferencias FD central,True
+B_2aneis_alinhados V1_interna_Sxx_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_Sxx_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_Sxy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_Sxy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_Sxz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_Sxz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_Syy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_Syy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_Syz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_Syz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_Szz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_Szz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_R1_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_R1_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_R2_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_R2_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V1_interna_Iso_h+0.05: verdade SPD,True
+B_2aneis_alinhados V1_interna_Iso_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_Sxx_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_Sxx_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_Sxy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_Sxy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_Sxz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_Sxz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_Syy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_Syy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_Syz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_Syz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_Szz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_Szz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_R1_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_R1_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_R2_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_R2_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V2_periferica_Iso_h+0.05: verdade SPD,True
+B_2aneis_alinhados V2_periferica_Iso_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_Sxx_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_Sxx_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_Sxy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_Sxy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_Sxz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_Sxz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_Syy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_Syy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_Syz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_Syz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_Szz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_Szz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_R1_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_R1_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_R2_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_R2_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V3_inferior_Iso_h+0.05: verdade SPD,True
+B_2aneis_alinhados V3_inferior_Iso_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_Sxx_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_Sxx_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_Sxy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_Sxy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_Sxz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_Sxz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_Syy_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_Syy_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_Syz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_Syz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_Szz_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_Szz_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_R1_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_R1_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_R2_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_R2_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados V4_superior_Iso_h+0.05: verdade SPD,True
+B_2aneis_alinhados V4_superior_Iso_h+0.05: FEM tangente e reciproco,True
+B_2aneis_alinhados P0_skip3: QR-SVD conserva Frobenius,True
+B_2aneis_alinhados P0_skip3: projecao observavel F-volume e Jx,True
+B_2aneis_alinhados P0_skip3: FEM no subespaco estrutural,True
+B_2aneis_alinhados_P0_skip3 Original: penalizacao e Gram dual verificados,True
+B_2aneis_alinhados_P0_skip3 Original: equacoes duais e amostras primais,True
+B_2aneis_alinhados_P0_skip3 Original: metricas principais finitas e SPD registrada,True
+B_2aneis_alinhados_P0_skip3 Frob_esp_comum: penalizacao e Gram dual verificados,True
+B_2aneis_alinhados_P0_skip3 Frob_esp_comum: equacoes duais e amostras primais,True
+B_2aneis_alinhados_P0_skip3 Frob_esp_comum: metricas principais finitas e SPD registrada,True
+B_2aneis_alinhados_P0_skip3 Selecionada_1217: penalizacao e Gram dual verificados,True
+B_2aneis_alinhados_P0_skip3 Selecionada_1217: equacoes duais e amostras primais,True
+B_2aneis_alinhados_P0_skip3 Selecionada_1217: metricas principais finitas e SPD registrada,True
+B_2aneis_alinhados P1_cruzado: QR-SVD conserva Frobenius,True
+B_2aneis_alinhados P1_cruzado: projecao observavel F-volume e Jx,True
+B_2aneis_alinhados P1_cruzado: FEM no subespaco estrutural,True
+B_2aneis_alinhados_P1_cruzado Original: penalizacao e Gram dual verificados,True
+B_2aneis_alinhados_P1_cruzado Original: equacoes duais e amostras primais,True
+B_2aneis_alinhados_P1_cruzado Original: metricas principais finitas e SPD registrada,True
+B_2aneis_alinhados_P1_cruzado Frob_esp_comum: penalizacao e Gram dual verificados,True
+B_2aneis_alinhados_P1_cruzado Frob_esp_comum: equacoes duais e amostras primais,True
+B_2aneis_alinhados_P1_cruzado Frob_esp_comum: metricas principais finitas e SPD registrada,True
+B_2aneis_alinhados_P1_cruzado Selecionada_1217: penalizacao e Gram dual verificados,True
+B_2aneis_alinhados_P1_cruzado Selecionada_1217: equacoes duais e amostras primais,True
+B_2aneis_alinhados_P1_cruzado Selecionada_1217: metricas principais finitas e SPD registrada,True
+C_2aneis_defasados: areas individuais iguais ao original,True
+C_2aneis_defasados: areas nao excedem contorno (cunhas disjuntas por construcao),True
+"C_2aneis_defasados: Hua simetrica, constante no nucleo e area virtual",True
+C_2aneis_defasados: sistema antes de GND simetrico e constante no nucleo,True
+C_2aneis_defasados: FEM referencia e reciprocidade,True
+C_2aneis_defasados: J transferencias finita,True
+C_2aneis_defasados: Jacobiana transferencias FD central,True
+C_2aneis_defasados V1_interna_Sxx_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_Sxx_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_Sxy_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_Sxy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_Sxz_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_Sxz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_Syy_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_Syy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_Syz_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_Syz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_Szz_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_Szz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_R1_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_R1_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_R2_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_R2_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V1_interna_Iso_h+0.05: verdade SPD,True
+C_2aneis_defasados V1_interna_Iso_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_Sxx_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_Sxx_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_Sxy_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_Sxy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_Sxz_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_Sxz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_Syy_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_Syy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_Syz_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_Syz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_Szz_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_Szz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_R1_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_R1_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_R2_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_R2_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V2_periferica_Iso_h+0.05: verdade SPD,True
+C_2aneis_defasados V2_periferica_Iso_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_Sxx_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_Sxx_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_Sxy_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_Sxy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_Sxz_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_Sxz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_Syy_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_Syy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_Syz_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_Syz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_Szz_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_Szz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_R1_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_R1_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_R2_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_R2_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V3_inferior_Iso_h+0.05: verdade SPD,True
+C_2aneis_defasados V3_inferior_Iso_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_Sxx_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_Sxx_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_Sxy_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_Sxy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_Sxz_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_Sxz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_Syy_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_Syy_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_Syz_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_Syz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_Szz_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_Szz_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_R1_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_R1_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_R2_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_R2_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados V4_superior_Iso_h+0.05: verdade SPD,True
+C_2aneis_defasados V4_superior_Iso_h+0.05: FEM tangente e reciproco,True
+C_2aneis_defasados P0_skip3: QR-SVD conserva Frobenius,True
+C_2aneis_defasados P0_skip3: projecao observavel F-volume e Jx,True
+C_2aneis_defasados P0_skip3: FEM no subespaco estrutural,True
+C_2aneis_defasados_P0_skip3 Original: penalizacao e Gram dual verificados,True
+C_2aneis_defasados_P0_skip3 Original: equacoes duais e amostras primais,True
+C_2aneis_defasados_P0_skip3 Original: metricas principais finitas e SPD registrada,True
+C_2aneis_defasados_P0_skip3 Frob_esp_comum: penalizacao e Gram dual verificados,True
+C_2aneis_defasados_P0_skip3 Frob_esp_comum: equacoes duais e amostras primais,True
+C_2aneis_defasados_P0_skip3 Frob_esp_comum: metricas principais finitas e SPD registrada,True
+C_2aneis_defasados_P0_skip3 Selecionada_1217: penalizacao e Gram dual verificados,True
+C_2aneis_defasados_P0_skip3 Selecionada_1217: equacoes duais e amostras primais,True
+C_2aneis_defasados_P0_skip3 Selecionada_1217: metricas principais finitas e SPD registrada,True
+C_2aneis_defasados P1_cruzado: QR-SVD conserva Frobenius,True
+C_2aneis_defasados P1_cruzado: projecao observavel F-volume e Jx,True
+C_2aneis_defasados P1_cruzado: FEM no subespaco estrutural,True
+C_2aneis_defasados_P1_cruzado Original: penalizacao e Gram dual verificados,True
+C_2aneis_defasados_P1_cruzado Original: equacoes duais e amostras primais,True
+C_2aneis_defasados_P1_cruzado Original: metricas principais finitas e SPD registrada,True
+C_2aneis_defasados_P1_cruzado Frob_esp_comum: penalizacao e Gram dual verificados,True
+C_2aneis_defasados_P1_cruzado Frob_esp_comum: equacoes duais e amostras primais,True
+C_2aneis_defasados_P1_cruzado Frob_esp_comum: metricas principais finitas e SPD registrada,True
+C_2aneis_defasados_P1_cruzado Selecionada_1217: penalizacao e Gram dual verificados,True
+C_2aneis_defasados_P1_cruzado Selecionada_1217: equacoes duais e amostras primais,True
+C_2aneis_defasados_P1_cruzado Selecionada_1217: metricas principais finitas e SPD registrada,True
+reconstrucoes com identificacao unica,True
+6 configuracoes e todos os dados completos,True
