@@ -1,0 +1,375 @@
+teste,aprovado
+discrepancia projetada e limite nulo,True
+solucao primal versus dual,True
+decomposicao ortogonal do ruido,True
+certificado SPD e autovalor exato quando necessario,True
+certificado SPD positivo,True
+"ruido reproduzivel, escalonado e pareado",True
+"ruido branco: media, variancia e covariancia",True
+Jacobiana previamente validada por FD,True
+Etapas 12.11 e 12.13 com testes aprovados,True
+"dimensoes, unidades e ordem da Jacobiana",True
+malha e topologia validas,True
+volumes e centroides coerentes,True
+"Caso C, contato e referencia SPD",True
+"protocolo Skip-3, 1 mA, 192 medidas na ordem original",True
+espectro original sem reparametrizacao,True
+posto 98 e valores singulares ordenados,True
+ortonormalidade de U e identidade espectral de R,True
+subespaco estrutural e ordem de medidas,True
+norma de J registrada coincide com espectro,True
+centroides e componentes das inclusoes,True
+P1_central: mesma referencia e ordem de medidas,True
+P1_central: inclusao P0 e direcao validas,True
+P1_central: dados FEM e linearizados coerentes,True
+P2_periferica: mesma referencia e ordem de medidas,True
+P2_periferica: inclusao P0 e direcao validas,True
+P2_periferica: dados FEM e linearizados coerentes,True
+P3_axial: mesma referencia e ordem de medidas,True
+P3_axial: inclusao P0 e direcao validas,True
+P3_axial: dados FEM e linearizados coerentes,True
+faces manifold (1 ou 2 proprietarios),True
+geometria das faces internas,True
+"L simetrica, PSD e constante no nucleo",True
+contagem e conectividade das faces,True
+normas de todas as linhas e colunas de J,True
+J no subespaco estrutural,True
+Jx verdadeiro reproduz dados lineares,True
+dados lineares e FEM no subespaco estrutural,True
+12.17: testes aprovados e mesma referencia,True
+12.17: grafo e sensibilidade reproduzidos,True
+12.17: configuracao selecionada esperada,True
+geometria nominal do cilindro,True
+V1_interna: esfera interna e suporte independente dos 3 casos de treino,True
+V2_periferica: esfera interna e suporte independente dos 3 casos de treino,True
+V3_inferior: esfera interna e suporte independente dos 3 casos de treino,True
+V4_superior: esfera interna e suporte independente dos 3 casos de treino,True
+V1_maior: esfera interna e suporte independente dos 3 casos de treino,True
+comparacao de volume com centro fixo,True
+"casos definidos antes dos dados, sem duplicidade",True
+todas direcoes normalizadas em Frobenius,True
+MSH: ordem de nos e tetraedros identica a J,True
+MSH: 16 grupos de eletrodos e GND,True
+MSH: triangulos dos eletrodos no contorno,True
+gradientes P1 reproduzem campo afim e particao da unidade,True
+K volume+Hua simetrica e constante no nucleo antes do GND,True
+FEM referencia: residuo e reciprocidade,True
+d0 e potenciais FEM de referencia reproduzidos,True
+P1_central: FEM 12.13 reproduzido por montagem independente,True
+P2_periferica: FEM 12.13 reproduzido por montagem independente,True
+P3_axial: FEM 12.13 reproduzido por montagem independente,True
+V1_interna_Sxx_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_Sxx_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Sxx_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_Sxx_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Sxy_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_Sxy_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Sxy_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_Sxy_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Sxz_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_Sxz_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Sxz_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_Sxz_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Syy_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_Syy_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Syy_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_Syy_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Syz_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_Syz_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Syz_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_Syz_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Szz_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_Szz_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Szz_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_Szz_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_R1_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_R1_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_R1_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_R1_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_R2_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_R2_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_R2_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_R2_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Iso_h-0.05: tensor verdadeiro SPD,True
+"V1_interna_Iso_h-0.05: FEM, metodo tangente e subespaco",True
+V1_interna_Iso_h+0.05: tensor verdadeiro SPD,True
+"V1_interna_Iso_h+0.05: FEM, metodo tangente e subespaco",True
+V1_interna_R1_h-0.2: tensor verdadeiro SPD,True
+"V1_interna_R1_h-0.2: FEM, metodo tangente e subespaco",True
+V1_interna_R1_h+0.2: tensor verdadeiro SPD,True
+"V1_interna_R1_h+0.2: FEM, metodo tangente e subespaco",True
+V2_periferica_Sxx_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_Sxx_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Sxx_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_Sxx_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Sxy_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_Sxy_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Sxy_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_Sxy_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Sxz_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_Sxz_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Sxz_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_Sxz_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Syy_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_Syy_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Syy_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_Syy_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Syz_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_Syz_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Syz_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_Syz_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Szz_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_Szz_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Szz_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_Szz_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_R1_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_R1_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_R1_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_R1_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_R2_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_R2_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_R2_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_R2_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Iso_h-0.05: tensor verdadeiro SPD,True
+"V2_periferica_Iso_h-0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_Iso_h+0.05: tensor verdadeiro SPD,True
+"V2_periferica_Iso_h+0.05: FEM, metodo tangente e subespaco",True
+V2_periferica_R1_h-0.2: tensor verdadeiro SPD,True
+"V2_periferica_R1_h-0.2: FEM, metodo tangente e subespaco",True
+V2_periferica_R1_h+0.2: tensor verdadeiro SPD,True
+"V2_periferica_R1_h+0.2: FEM, metodo tangente e subespaco",True
+V3_inferior_Sxx_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_Sxx_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Sxx_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_Sxx_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Sxy_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_Sxy_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Sxy_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_Sxy_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Sxz_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_Sxz_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Sxz_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_Sxz_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Syy_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_Syy_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Syy_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_Syy_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Syz_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_Syz_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Syz_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_Syz_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Szz_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_Szz_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Szz_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_Szz_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_R1_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_R1_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_R1_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_R1_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_R2_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_R2_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_R2_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_R2_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Iso_h-0.05: tensor verdadeiro SPD,True
+"V3_inferior_Iso_h-0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_Iso_h+0.05: tensor verdadeiro SPD,True
+"V3_inferior_Iso_h+0.05: FEM, metodo tangente e subespaco",True
+V3_inferior_R1_h-0.2: tensor verdadeiro SPD,True
+"V3_inferior_R1_h-0.2: FEM, metodo tangente e subespaco",True
+V3_inferior_R1_h+0.2: tensor verdadeiro SPD,True
+"V3_inferior_R1_h+0.2: FEM, metodo tangente e subespaco",True
+V4_superior_Sxx_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_Sxx_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Sxx_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_Sxx_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Sxy_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_Sxy_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Sxy_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_Sxy_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Sxz_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_Sxz_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Sxz_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_Sxz_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Syy_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_Syy_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Syy_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_Syy_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Syz_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_Syz_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Syz_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_Syz_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Szz_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_Szz_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Szz_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_Szz_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_R1_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_R1_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_R1_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_R1_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_R2_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_R2_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_R2_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_R2_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Iso_h-0.05: tensor verdadeiro SPD,True
+"V4_superior_Iso_h-0.05: FEM, metodo tangente e subespaco",True
+V4_superior_Iso_h+0.05: tensor verdadeiro SPD,True
+"V4_superior_Iso_h+0.05: FEM, metodo tangente e subespaco",True
+V4_superior_R1_h-0.2: tensor verdadeiro SPD,True
+"V4_superior_R1_h-0.2: FEM, metodo tangente e subespaco",True
+V4_superior_R1_h+0.2: tensor verdadeiro SPD,True
+"V4_superior_R1_h+0.2: FEM, metodo tangente e subespaco",True
+V1_maior_R1_h-0.05: tensor verdadeiro SPD,True
+"V1_maior_R1_h-0.05: FEM, metodo tangente e subespaco",True
+V1_maior_R1_h+0.05: tensor verdadeiro SPD,True
+"V1_maior_R1_h+0.05: FEM, metodo tangente e subespaco",True
+Original: diagonal positiva e simetria K,True
+Original: WZ=B.T,True
+Original: simetria Gram dual,True
+Original: Gram positivo no subespaco estrutural,True
+Original beta_fixo: equacoes normais,True
+Original beta_fixo: residuo direto,True
+Original residuo_igual: equacoes normais,True
+Original residuo_igual: residuo direto,True
+Original: alvo limpo reproduzido,True
+Original: espectro 12.17 reproduzido,True
+Original: residuos alvo 12.17 reproduzidos,True
+Original P1_central: verdade/metadata da 12.16,True
+Original P1_central beta_fixo linear: dados/beta da 12.16,True
+Original P1_central beta_fixo FEM: dados/beta da 12.16,True
+Original P1_central residuo_igual linear: dados/beta da 12.16,True
+Original P1_central residuo_igual FEM: dados/beta da 12.16,True
+Original P2_periferica: verdade/metadata da 12.16,True
+Original P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Original P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Original P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Original P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Original P3_axial: verdade/metadata da 12.16,True
+Original P3_axial beta_fixo linear: dados/beta da 12.16,True
+Original P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Original P3_axial residuo_igual linear: dados/beta da 12.16,True
+Original P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Original: espectro da 12.16,True
+Original: campos da 12.16,True
+Original: residuos limpos equivalentes,True
+Original amostra_sem_ruido_beta_fixo: equacoes normais,True
+Original: via primal sem_ruido beta_fixo,True
+Original amostra_sem_ruido_residuo_igual: equacoes normais,True
+Original: via primal sem_ruido residuo_igual,True
+Original amostra_relativo_pct_beta_fixo: equacoes normais,True
+Original: via primal relativo_pct beta_fixo,True
+Original amostra_relativo_pct_discrepancia: equacoes normais,True
+Original: via primal relativo_pct discrepancia,True
+Original: equacoes duais de todas solucoes finitas,True
+Original: discrepancia em todas solucoes nao nulas,True
+Original: metricas principais finitas,True
+Combinada_1216: diagonal positiva e simetria K,True
+Combinada_1216: WZ=B.T,True
+Combinada_1216: simetria Gram dual,True
+Combinada_1216: Gram positivo no subespaco estrutural,True
+Combinada_1216 beta_fixo: equacoes normais,True
+Combinada_1216 beta_fixo: residuo direto,True
+Combinada_1216 residuo_igual: equacoes normais,True
+Combinada_1216 residuo_igual: residuo direto,True
+Combinada_1216: alvo limpo reproduzido,True
+Combinada_1216: espectro 12.17 reproduzido,True
+Combinada_1216: residuos alvo 12.17 reproduzidos,True
+Combinada_1216 P1_central: verdade/metadata da 12.16,True
+Combinada_1216 P1_central beta_fixo linear: dados/beta da 12.16,True
+Combinada_1216 P1_central beta_fixo FEM: dados/beta da 12.16,True
+Combinada_1216 P1_central residuo_igual linear: dados/beta da 12.16,True
+Combinada_1216 P1_central residuo_igual FEM: dados/beta da 12.16,True
+Combinada_1216 P2_periferica: verdade/metadata da 12.16,True
+Combinada_1216 P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Combinada_1216 P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Combinada_1216 P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Combinada_1216 P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Combinada_1216 P3_axial: verdade/metadata da 12.16,True
+Combinada_1216 P3_axial beta_fixo linear: dados/beta da 12.16,True
+Combinada_1216 P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Combinada_1216 P3_axial residuo_igual linear: dados/beta da 12.16,True
+Combinada_1216 P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Combinada_1216: espectro da 12.16,True
+Combinada_1216: campos da 12.16,True
+Combinada_1216: residuos limpos equivalentes,True
+Combinada_1216 amostra_sem_ruido_beta_fixo: equacoes normais,True
+Combinada_1216: via primal sem_ruido beta_fixo,True
+Combinada_1216 amostra_sem_ruido_residuo_igual: equacoes normais,True
+Combinada_1216: via primal sem_ruido residuo_igual,True
+Combinada_1216 amostra_relativo_pct_beta_fixo: equacoes normais,True
+Combinada_1216: via primal relativo_pct beta_fixo,True
+Combinada_1216 amostra_relativo_pct_discrepancia: equacoes normais,True
+Combinada_1216: via primal relativo_pct discrepancia,True
+Combinada_1216: equacoes duais de todas solucoes finitas,True
+Combinada_1216: discrepancia em todas solucoes nao nulas,True
+Combinada_1216: metricas principais finitas,True
+Selecionada_1217: diagonal positiva e simetria K,True
+Selecionada_1217: WZ=B.T,True
+Selecionada_1217: simetria Gram dual,True
+Selecionada_1217: Gram positivo no subespaco estrutural,True
+Selecionada_1217 beta_fixo: equacoes normais,True
+Selecionada_1217 beta_fixo: residuo direto,True
+Selecionada_1217 residuo_igual: equacoes normais,True
+Selecionada_1217 residuo_igual: residuo direto,True
+Selecionada_1217: alvo limpo reproduzido,True
+Selecionada_1217: espectro 12.17 reproduzido,True
+Selecionada_1217: residuos alvo 12.17 reproduzidos,True
+Selecionada_1217 P1_central: verdade/metadata da 12.16,True
+Selecionada_1217 P1_central beta_fixo linear: dados/beta da 12.16,True
+Selecionada_1217 P1_central beta_fixo FEM: dados/beta da 12.16,True
+Selecionada_1217 P1_central residuo_igual linear: dados/beta da 12.16,True
+Selecionada_1217 P1_central residuo_igual FEM: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica: verdade/metadata da 12.16,True
+Selecionada_1217 P2_periferica beta_fixo linear: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica beta_fixo FEM: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica residuo_igual linear: dados/beta da 12.16,True
+Selecionada_1217 P2_periferica residuo_igual FEM: dados/beta da 12.16,True
+Selecionada_1217 P3_axial: verdade/metadata da 12.16,True
+Selecionada_1217 P3_axial beta_fixo linear: dados/beta da 12.16,True
+Selecionada_1217 P3_axial beta_fixo FEM: dados/beta da 12.16,True
+Selecionada_1217 P3_axial residuo_igual linear: dados/beta da 12.16,True
+Selecionada_1217 P3_axial residuo_igual FEM: dados/beta da 12.16,True
+Selecionada_1217: espectro da 12.16,True
+Selecionada_1217: campos da 12.16,True
+Selecionada_1217: residuos limpos equivalentes,True
+Selecionada_1217 amostra_sem_ruido_beta_fixo: equacoes normais,True
+Selecionada_1217: via primal sem_ruido beta_fixo,True
+Selecionada_1217 amostra_sem_ruido_residuo_igual: equacoes normais,True
+Selecionada_1217: via primal sem_ruido residuo_igual,True
+Selecionada_1217 amostra_relativo_pct_beta_fixo: equacoes normais,True
+Selecionada_1217: via primal relativo_pct beta_fixo,True
+Selecionada_1217 amostra_relativo_pct_discrepancia: equacoes normais,True
+Selecionada_1217: via primal relativo_pct discrepancia,True
+Selecionada_1217: equacoes duais de todas solucoes finitas,True
+Selecionada_1217: discrepancia em todas solucoes nao nulas,True
+Selecionada_1217: metricas principais finitas,True
+Alternativa_lambda1: diagonal positiva e simetria K,True
+Alternativa_lambda1: WZ=B.T,True
+Alternativa_lambda1: simetria Gram dual,True
+Alternativa_lambda1: Gram positivo no subespaco estrutural,True
+Alternativa_lambda1 beta_fixo: equacoes normais,True
+Alternativa_lambda1 beta_fixo: residuo direto,True
+Alternativa_lambda1 residuo_igual: equacoes normais,True
+Alternativa_lambda1 residuo_igual: residuo direto,True
+Alternativa_lambda1: alvo limpo reproduzido,True
+Alternativa_lambda1: espectro 12.17 reproduzido,True
+Alternativa_lambda1: residuos alvo 12.17 reproduzidos,True
+Alternativa_lambda1 P1_central linear: erro e beta 12.17,True
+Alternativa_lambda1 P1_central FEM: erro e beta 12.17,True
+Alternativa_lambda1 P2_periferica linear: erro e beta 12.17,True
+Alternativa_lambda1 P2_periferica FEM: erro e beta 12.17,True
+Alternativa_lambda1 P3_axial linear: erro e beta 12.17,True
+Alternativa_lambda1 P3_axial FEM: erro e beta 12.17,True
+Alternativa_lambda1: residuos limpos equivalentes,True
+Alternativa_lambda1 amostra_sem_ruido_beta_fixo: equacoes normais,True
+Alternativa_lambda1: via primal sem_ruido beta_fixo,True
+Alternativa_lambda1 amostra_sem_ruido_residuo_igual: equacoes normais,True
+Alternativa_lambda1: via primal sem_ruido residuo_igual,True
+Alternativa_lambda1 amostra_relativo_pct_beta_fixo: equacoes normais,True
+Alternativa_lambda1: via primal relativo_pct beta_fixo,True
+Alternativa_lambda1 amostra_relativo_pct_discrepancia: equacoes normais,True
+Alternativa_lambda1: via primal relativo_pct discrepancia,True
+Alternativa_lambda1: equacoes duais de todas solucoes finitas,True
+Alternativa_lambda1: discrepancia em todas solucoes nao nulas,True
+Alternativa_lambda1: metricas principais finitas,True
+contagem e identificacao univoca das reconstrucoes,True
+"arquivos, comparacoes pareadas e figuras",True
