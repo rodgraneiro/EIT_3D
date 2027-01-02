@@ -779,19 +779,22 @@ class HuaElectrodes2DAnisotropic(MyMesh):
         self.Elements = [None] * self.NumberOfElements # alocando vetor de elementos (triângulos do meio + elementos dos eletrodos)
 
         # Setando variáveis das classes elemento (a mesma variável para toda a classe)
-        elements.LinearTriangleAnisotropic.Coordinates = self.Coordinates
-        elements.LinearTriangleAnisotropic.Altura2D = self.altura2D # define a altura padrão como 1cm
+        #elements.LinearTriangleAnisotropic.Coordinates = self.Coordinates
+        #elements.LinearTriangleAnisotropic.Altura2D = self.altura2D # define a altura padrão como 1cm
         #elements.LinearTriangleAnisotropic.thetaAngle = self.thetaAngle # define a altura padrão como 1cm
         #elements.LinearTriangleAnisotropic.sigmaX = self.sigmaX # define a altura padrão como 1cm
         #elements.LinearTriangleAnisotropic.sigmaY = self.sigmaY # define a altura padrão como 1cm
 
-        elements.LinearLineHua.Coordinates = self.Coordinates
-        elements.LinearLineHua.Altura2D = self.altura2D # define a altura padrão como 1cm
+        #elements.LinearLineHua.Coordinates = self.Coordinates
+        #elements.LinearLineHua.Altura2D = self.altura2D # define a altura padrão como 1cm
+        
 
         # Pegando elementos triangulares:
         for idx in range(n_elementos_msh):
             self.Elements[idx] = elements.LinearTriangleAnisotropic()
             self.Elements[idx].mymesh = self
+            self.Elements[idx].Coordinates = self.Coordinates
+            self.Elements[idx].Altura2D = self.altura2D
             self.Elements[idx].ElementIndex = idx
             self.Elements[idx].Topology = self.msh_topology[idx]
             self.Elements[idx].PhysicalEntity = self.msh_physical_groups[idx]
@@ -803,6 +806,8 @@ class HuaElectrodes2DAnisotropic(MyMesh):
             idx = idy + n_elementos_msh
             self.Elements[idx] = elements.LinearLineHua()
             self.Elements[idx].mymesh = self
+            self.Elements[idx].Coordinates = self.Coordinates
+            self.Elements[idx].Altura2D = self.altura2D
             self.Elements[idx].ElementIndex = idx
             self.Elements[idx].PhysicalEntity = physical_groups_lines[idy]
             noh_virtual = self.ElectrodeNodes[self.Elements[idx].PhysicalEntity - 5001]
